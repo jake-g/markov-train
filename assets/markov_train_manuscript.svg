@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" width="850" height="1100" role="img" aria-labelledby="ms1-title ms1-desc">
+  <title id="ms1-title">IX. On the Markov Train — Philosophical Transactions (1906), Page I</title>
+  <desc id="ms1-desc">Page 412 of the 1906 Royal Society memoir by Gake Jarrison, Esq., F.R.S., presenting the Abstract, Equations (1) to (4), and Figures 1 and 2 of the Markov Train framework.</desc>
+  <defs>
+    <!-- Aged rag paper -->
+    <radialGradient id="paperGrad" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#f7efe0"/>
+      <stop offset="70%" stop-color="#efe3ca"/>
+      <stop offset="100%" stop-color="#dfd0b0"/>
+    </radialGradient>
+
+    <!-- Paper fiber grain -->
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.45
+        0 0 0 0 0.35
+        0 0 0 0 0.22
+        0 0 0 0.055 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+
+    <!-- Engraving arrowheads -->
+    <marker id="arrowInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#231d18"/>
+    </marker>
+    <marker id="arrowLoop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#231d18"/>
+    </marker>
+
+    <style>
+      .ink { fill: #231d18; font-family: "Baskerville", "Times New Roman", "STIX Two Text", Georgia, serif; }
+      .ink-muted { fill: #4a3f35; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+      .running-head { font-size: 11px; letter-spacing: 1.8px; }
+      .title-num { font-size: 15px; font-weight: bold; }
+      .title-main { font-size: 15.2px; letter-spacing: 0.35px; }
+      .author { font-size: 12.5px; letter-spacing: 0.6px; }
+      .comm { font-size: 11px; font-style: italic; }
+      .sec-head { font-size: 12px; letter-spacing: 3px; font-weight: bold; }
+      .sub-head { font-size: 11.2px; letter-spacing: 1.8px; font-weight: bold; }
+      .body { font-size: 12.6px; }
+      .eq-note { font-size: 11.4px; font-style: italic; fill: #3b3129; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+      .eq { font-size: 12.8px; }
+      .caption { font-size: 10.3px; font-style: italic; }
+      .diag-title { font-size: 9.2px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; font-weight: bold; letter-spacing: 0.8px; }
+      .diag-label { font-size: 9.6px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; }
+      .diag-small { font-size: 8.3px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #3b3129; }
+      .footer { font-size: 11px; letter-spacing: 1.2px; }
+      .catch { font-size: 10.5px; font-style: italic; fill: #4a3f35; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+    </style>
+  </defs>
+
+  <!-- Paper Sheet & Grain -->
+  <rect x="0" y="0" width="850" height="1100" fill="url(#paperGrad)"/>
+  <rect x="0" y="0" width="850" height="1100" fill="#8b6f47" filter="url(#paperGrain)" opacity="0.65"/>
+  <rect x="0" y="0" width="850" height="1100" fill="none" stroke="#c8b48e" stroke-width="18" opacity="0.35"/>
+
+  <!-- Subtle Foxing Marks -->
+  <circle cx="114" cy="136" r="2.1" fill="#8d724c" opacity="0.15"/>
+  <circle cx="748" cy="298" r="1.6" fill="#8d724c" opacity="0.16"/>
+  <circle cx="695" cy="912" r="2.5" fill="#8d724c" opacity="0.13"/>
+  <circle cx="132" cy="975" r="1.7" fill="#8d724c" opacity="0.15"/>
+
+  <!-- Outer Print Margin Rule -->
+  <rect x="50" y="46" width="750" height="1008" fill="none" stroke="#231d18" stroke-width="0.6" opacity="0.22"/>
+
+  <!-- Running Header -->
+  <text x="85" y="76" class="ink running-head">VOL. CCVI.—SER. A.</text>
+  <text x="425" y="76" text-anchor="middle" class="ink running-head">PHILOSOPHICAL TRANSACTIONS.</text>
+  <text x="765" y="76" text-anchor="end" class="ink running-head">[1906]</text>
+  <line x1="85" y1="84" x2="765" y2="84" stroke="#231d18" stroke-width="1.1"/>
+  <line x1="85" y1="87" x2="765" y2="87" stroke="#231d18" stroke-width="0.45"/>
+
+  <!-- Title & Author -->
+  <text x="425" y="116" text-anchor="middle" class="ink title-main">
+    <tspan class="title-num">IX. </tspan>
+    <tspan font-style="italic">On the </tspan>
+    <tspan font-weight="bold" letter-spacing="1.4">MARKOV TRAIN</tspan>
+    <tspan font-style="italic">: A Modular Locomotive Theory of Cartographic</tspan>
+  </text>
+  <text x="425" y="137" text-anchor="middle" class="ink title-main" font-style="italic">
+    Rail-Graphs and Self-Refining Automaton Consciousness.
+  </text>
+
+  <text x="425" y="165" text-anchor="middle" class="ink author">
+    By <tspan font-weight="bold">GAKE JARRISON</tspan>, Esq., <tspan font-style="italic">F.R.S.</tspan>
+  </text>
+  <text x="425" y="184" text-anchor="middle" class="ink-muted comm">
+    (Received September 14, 1906; Read November 15, 1906.)
+  </text>
+
+  <!-- Ornamental Rule -->
+  <line x1="255" y1="201" x2="595" y2="201" stroke="#231d18" stroke-width="0.8"/>
+  <circle cx="425" cy="201" r="2.1" fill="#231d18"/>
+
+  <!-- ABSTRACT -->
+  <text x="425" y="224" text-anchor="middle" class="ink sec-head">ABSTRACT.</text>
+
+  <!-- Drop Cap "C" -->
+  <g transform="translate(85, 238)">
+    <rect x="0" y="0" width="42" height="44" fill="none" stroke="#231d18" stroke-width="1.2"/>
+    <rect x="3" y="3" width="36" height="38" fill="none" stroke="#231d18" stroke-width="0.5"/>
+    <path d="M5,8 L11,8 M31,8 L37,8 M5,36 L11,36 M31,36 L37,36" stroke="#231d18" stroke-width="0.4" opacity="0.6"/>
+    <text x="21" y="33" text-anchor="middle" class="ink" font-size="34" font-weight="bold">C</text>
+  </g>
+
+  <text x="136" y="251" class="ink body">
+    LASSICAL Markov chains model thought as a solitary point stepping along fixed ledgers.
+  </text>
+  <text x="136" y="270" class="ink body">
+    We formulate instead the <tspan font-style="italic">Markov Train</tspan> 𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>: a modular steam consist hauling <tspan font-style="italic">k</tspan> specialized brass
+  </text>
+  <text x="136" y="289" class="ink body">
+    carriages across a plastic rail-graph <tspan font-style="italic">G</tspan><tspan baseline-shift="sub" font-size="8.5">t</tspan>. Although routing at each switch remains locally Markovian,
+  </text>
+  <text x="85" y="308" class="ink body">
+    coupled stock preserves route memory, vanguard cranes lay fresh iron around impassable relief, consists
+  </text>
+  <text x="85" y="327" class="ink body">
+    unite at Classification Yards, and a trailing <tspan font-style="italic">Auto-Forge</tspan> re-engineers the locomotive during transit.
+  </text>
+
+  <!-- § 1. FUNDAMENTAL EQUATIONS -->
+  <line x1="85" y1="346" x2="765" y2="346" stroke="#231d18" stroke-width="0.5" opacity="0.45"/>
+  <text x="425" y="366" text-anchor="middle" class="ink sub-head">§ 1.&#160; FUNDAMENTAL EQUATIONS.</text>
+
+  <!-- Eq (1) -->
+  <text x="85" y="389" class="eq-note">State consist (<tspan font-style="normal">v<tspan baseline-shift="sub" font-size="7.5">t</tspan></tspan> junction, <tspan font-style="normal">𝒞<tspan baseline-shift="sub" font-size="7.5">t</tspan></tspan> coupled stock from five foundry classes, <tspan font-style="normal">Φ<tspan baseline-shift="sub" font-size="7.5">t</tspan></tspan> governor calibration):</text>
+  <text x="412" y="410" text-anchor="middle" class="ink eq">
+    𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan> = (<tspan font-style="italic">v</tspan><tspan baseline-shift="sub" font-size="8.5">t</tspan>, 𝒞<tspan baseline-shift="sub" font-size="8.5">t</tspan>, Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>), &#160;&#160; 𝒞<tspan baseline-shift="sub" font-size="8.5">t</tspan> = <tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8.5">1</tspan> ⊕ ··· ⊕ <tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8.5">k</tspan>, &#160;&#160; <tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8.5">i</tspan> ∈ {<tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8">M</tspan>, <tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8">S</tspan>, <tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8">V</tspan>, <tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8">F</tspan>, <tspan font-style="italic">c</tspan><tspan baseline-shift="sub" font-size="8">R</tspan>}.
+  </text>
+  <text x="765" y="410" text-anchor="end" class="ink eq">(1)</text>
+
+  <!-- Eq (2) -->
+  <text x="85" y="434" class="eq-note">Switch-point transition law over outgoing rails <tspan font-style="normal">N(v<tspan baseline-shift="sub" font-size="7.5">t</tspan>)</tspan> with track weights <tspan font-style="normal">w<tspan baseline-shift="sub" font-size="7.5">vu</tspan></tspan> and steam potential <tspan font-style="normal">ψ<tspan dx="1" baseline-shift="sub" font-size="7.5">u</tspan></tspan>:</text>
+  <text x="412" y="455" text-anchor="middle" class="ink eq">
+    Π<tspan baseline-shift="sub" font-size="8.5">v<tspan font-size="6.8">t</tspan>u</tspan>(𝒞<tspan baseline-shift="sub" font-size="8.5">t</tspan>, Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>) = Pr(<tspan font-style="italic">v</tspan><tspan baseline-shift="sub" font-size="8.5">t+1</tspan> = <tspan font-style="italic">u</tspan> | 𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>) = [ <tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">v<tspan font-size="6.8">t</tspan>u</tspan> · exp ψ<tspan dx="1.5" baseline-shift="sub" font-size="8.5">u</tspan>(𝒞<tspan baseline-shift="sub" font-size="8.5">t</tspan>, Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>) ] / ∑<tspan baseline-shift="sub" font-size="8.5">j∈N(v<tspan font-size="6.8">t</tspan>)</tspan> [ <tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">v<tspan font-size="6.8">t</tspan>j</tspan> · exp ψ<tspan dx="1.5" baseline-shift="sub" font-size="8.5">j</tspan>(𝒞<tspan baseline-shift="sub" font-size="8.5">t</tspan>, Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>) ].
+  </text>
+  <text x="765" y="455" text-anchor="end" class="ink eq">(2)</text>
+
+  <!-- Eq (3) -->
+  <text x="85" y="479" class="eq-note">Cartographic plasticity (rust decay <tspan font-style="normal">λ</tspan>, traffic reinforcement <tspan font-style="normal">αJ</tspan>, frontier laying <tspan font-style="normal">E<tspan baseline-shift="sub" font-size="7.5">new</tspan></tspan>, spur pruning):</text>
+  <text x="412" y="500" text-anchor="middle" class="ink eq">
+    <tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">vu</tspan><tspan baseline-shift="super" font-size="8.5">(t+1)</tspan> = (1 − λ)<tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">vu</tspan><tspan baseline-shift="super" font-size="8.5">(t)</tspan> + α <tspan font-style="italic">J</tspan><tspan baseline-shift="sub" font-size="8.5">vu</tspan>(𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>), &#160;&#160;&#160; <tspan font-style="italic">E</tspan><tspan baseline-shift="sub" font-size="8.5">t+1</tspan> = (<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" font-size="8.5">t</tspan> ∪ <tspan font-style="italic">E</tspan><tspan baseline-shift="sub" font-size="8.5">new</tspan>(𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>)) \ { <tspan font-style="italic">e</tspan> : <tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">e</tspan> &lt; ε }.
+  </text>
+  <text x="765" y="500" text-anchor="end" class="ink eq">(3)</text>
+
+  <!-- Eq (4) -->
+  <text x="85" y="524" class="eq-note">Recursive Auto-Forge operator <tspan font-style="normal">ℜ</tspan> consuming pneumatic logs <tspan font-style="normal">ℋ<tspan baseline-shift="sub" font-size="7.5">t</tspan></tspan> to strictly elevate boiler efficiency <tspan font-style="normal">η</tspan>:</text>
+  <text x="412" y="545" text-anchor="middle" class="ink eq">
+    (𝒞<tspan baseline-shift="sub" font-size="8.5">t+1</tspan>, Φ<tspan baseline-shift="sub" font-size="8.5">t+1</tspan>) = ℜ(𝒞<tspan baseline-shift="sub" font-size="8.5">t</tspan>, Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>, ℋ<tspan baseline-shift="sub" font-size="8.5">t</tspan>), &#160;&#160;&#160;&#160; subject to &#160; η(Φ<tspan baseline-shift="sub" font-size="8.5">t+1</tspan>) &gt; η(Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>).
+  </text>
+  <text x="765" y="545" text-anchor="end" class="ink eq">(4)</text>
+
+  <!-- TWO SIDE-BY-SIDE ENGRAVED FIGURES (y=568..762) -->
+
+  <!-- FIGURE 1 (LEFT): Self-Refining Consist -->
+  <g id="figure-1">
+    <rect x="85" y="568" width="328" height="194" fill="#f8f2e4" fill-opacity="0.45" stroke="#231d18" stroke-width="1.1"/>
+    <rect x="88" y="571" width="322" height="188" fill="none" stroke="#231d18" stroke-width="0.4"/>
+    <text x="249" y="587" text-anchor="middle" class="diag-title">FIG. 1. — SELF-REFINING CONSIST</text>
+
+    <!-- Track & Sleepers -->
+    <line x1="94" y1="714" x2="364" y2="714" stroke="#231d18" stroke-width="1.4"/>
+    <line x1="94" y1="717" x2="364" y2="717" stroke="#231d18" stroke-width="0.6"/>
+    <line x1="364" y1="714" x2="402" y2="714" stroke="#231d18" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+    <path d="M100,714 v5 M112,714 v5 M124,714 v5 M136,714 v5 M148,714 v5 M160,714 v5 M172,714 v5 M184,714 v5 M196,714 v5 M208,714 v5 M220,714 v5 M232,714 v5 M244,714 v5 M256,714 v5 M268,714 v5 M280,714 v5 M292,714 v5 M304,714 v5 M316,714 v5 M328,714 v5 M340,714 v5 M352,714 v5 M364,714 v5" stroke="#231d18" stroke-width="0.7"/>
+
+    <!-- Newly Forged Car (+c*) coupling to REAR -->
+    <rect x="97" y="685" width="28" height="21" fill="none" stroke="#231d18" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <circle cx="104" cy="710" r="3.4" fill="none" stroke="#231d18" stroke-width="0.9"/>
+    <circle cx="118" cy="710" r="3.4" fill="none" stroke="#231d18" stroke-width="0.9"/>
+    <text x="111" y="698" text-anchor="middle" class="diag-small">+c*</text>
+    <text x="111" y="732" text-anchor="middle" class="diag-small">Coupled</text>
+    <line x1="125" y1="699" x2="133" y2="699" stroke="#231d18" stroke-width="1.0" stroke-dasharray="2,1.5"/>
+
+    <!-- c_F: Auto-Forge Foundry -->
+    <rect x="133" y="681" width="44" height="25" fill="#efe4ce" stroke="#231d18" stroke-width="1.1"/>
+    <line x1="133" y1="686" x2="177" y2="686" stroke="#231d18" stroke-width="0.5"/>
+    <rect x="138" y="675" width="6" height="6" fill="#231d18"/>
+    <circle cx="143" cy="710" r="4" fill="none" stroke="#231d18" stroke-width="1"/>
+    <circle cx="167" cy="710" r="4" fill="none" stroke="#231d18" stroke-width="1"/>
+    <text x="155" y="699" text-anchor="middle" class="diag-label" font-weight="bold">c<tspan baseline-shift="sub" font-size="7">F</tspan></text>
+    <text x="155" y="732" text-anchor="middle" class="diag-small">Forge (ℜ)</text>
+
+    <line x1="177" y1="699" x2="185" y2="699" stroke="#231d18" stroke-width="1.3"/>
+
+    <!-- c_S: Memory Vault -->
+    <rect x="185" y="681" width="42" height="25" fill="#efe4ce" stroke="#231d18" stroke-width="1.1"/>
+    <line x1="185" y1="686" x2="227" y2="686" stroke="#231d18" stroke-width="0.5"/>
+    <circle cx="195" cy="710" r="4" fill="none" stroke="#231d18" stroke-width="1"/>
+    <circle cx="217" cy="710" r="4" fill="none" stroke="#231d18" stroke-width="1"/>
+    <text x="206" y="699" text-anchor="middle" class="diag-label" font-weight="bold">c<tspan baseline-shift="sub" font-size="7">S</tspan></text>
+    <text x="206" y="732" text-anchor="middle" class="diag-small">Store</text>
+
+    <line x1="227" y1="699" x2="235" y2="699" stroke="#231d18" stroke-width="1.3"/>
+
+    <!-- c_M: Logic Mill -->
+    <rect x="235" y="681" width="42" height="25" fill="#efe4ce" stroke="#231d18" stroke-width="1.1"/>
+    <line x1="235" y1="686" x2="277" y2="686" stroke="#231d18" stroke-width="0.5"/>
+    <circle cx="245" cy="710" r="4" fill="none" stroke="#231d18" stroke-width="1"/>
+    <circle cx="267" cy="710" r="4" fill="none" stroke="#231d18" stroke-width="1"/>
+    <text x="256" y="699" text-anchor="middle" class="diag-label" font-weight="bold">c<tspan baseline-shift="sub" font-size="7">M</tspan></text>
+    <text x="256" y="732" text-anchor="middle" class="diag-small">Mill</text>
+
+    <line x1="277" y1="699" x2="285" y2="699" stroke="#231d18" stroke-width="1.3"/>
+
+    <!-- Tender & Locomotive -->
+    <rect x="285" y="684" width="19" height="22" fill="#efe4ce" stroke="#231d18" stroke-width="1"/>
+    <circle cx="290" cy="710" r="3.4" fill="none" stroke="#231d18" stroke-width="1"/>
+    <circle cx="299" cy="710" r="3.4" fill="none" stroke="#231d18" stroke-width="1"/>
+
+    <!-- Cab & Boiler -->
+    <rect x="304" y="670" width="19" height="36" fill="#efe4ce" stroke="#231d18" stroke-width="1.1"/>
+    <rect x="308" y="675" width="9" height="9" fill="none" stroke="#231d18" stroke-width="0.7"/>
+    <rect x="323" y="679" width="31" height="24" fill="#efe4ce" stroke="#231d18" stroke-width="1.1"/>
+    <path d="M329,679 Q334,671 339,679" fill="#efe4ce" stroke="#231d18" stroke-width="0.9"/>
+    <path d="M343,679 L342,663 L351,663 L349,679 Z" fill="#231d18"/>
+    <path d="M346,660 Q341,652 349,648 Q356,644 351,638" fill="none" stroke="#231d18" stroke-width="0.7" stroke-dasharray="2,2"/>
+    <polygon points="354,694 364,709 354,709" fill="none" stroke="#231d18" stroke-width="0.9"/>
+    <circle cx="314" cy="709" r="5.2" fill="#efe4ce" stroke="#231d18" stroke-width="1.2"/>
+    <circle cx="329" cy="709" r="5.2" fill="#efe4ce" stroke="#231d18" stroke-width="1.2"/>
+    <circle cx="344" cy="709" r="4.3" fill="#efe4ce" stroke="#231d18" stroke-width="1.1"/>
+    <line x1="314" y1="709" x2="344" y2="709" stroke="#231d18" stroke-width="1"/>
+    <text x="328" y="732" text-anchor="middle" class="diag-small">Engine (Φ<tspan baseline-shift="sub" font-size="6">t</tspan>)</text>
+
+    <!-- Bow Track-Laying Boom -->
+    <line x1="354" y1="684" x2="394" y2="672" stroke="#231d18" stroke-width="1.1"/>
+    <line x1="354" y1="690" x2="394" y2="672" stroke="#231d18" stroke-width="0.7"/>
+    <line x1="391" y1="673" x2="391" y2="706" stroke="#231d18" stroke-width="0.7" stroke-dasharray="2,1.5"/>
+    <line x1="378" y1="707" x2="399" y2="707" stroke="#231d18" stroke-width="1.5"/>
+    <text x="384" y="732" text-anchor="middle" class="diag-small">Lay Rail</text>
+
+    <!-- Physical Overhead Roof Gantry Rail & Hoist Trolley -->
+    <line x1="155" y1="664" x2="334" y2="664" stroke="#231d18" stroke-width="1.2"/>
+    <line x1="155" y1="664" x2="155" y2="681" stroke="#231d18" stroke-width="0.9"/>
+    <line x1="206" y1="664" x2="206" y2="681" stroke="#231d18" stroke-width="0.8"/>
+    <line x1="256" y1="664" x2="256" y2="681" stroke="#231d18" stroke-width="0.8"/>
+    <line x1="313" y1="664" x2="313" y2="670" stroke="#231d18" stroke-width="0.9"/>
+    <rect x="228" y="659" width="14" height="5" fill="#231d18"/>
+    <line x1="164" y1="651" x2="322" y2="651" stroke="#231d18" stroke-width="0.85" stroke-dasharray="3,2" marker-end="url(#arrowLoop)"/>
+    <text x="242" y="643" text-anchor="middle" class="diag-small" font-style="italic">Roof Gantry: Forged Parts ℜ → Engine</text>
+
+    <!-- Pneumatic Steam-Log Pipe below carriages -->
+    <line x1="316" y1="721" x2="164" y2="721" stroke="#231d18" stroke-width="0.75" stroke-dasharray="2,2" marker-end="url(#arrowLoop)"/>
+    <text x="249" y="616" text-anchor="middle" class="diag-small" font-style="italic">
+      ℜ(𝒞<tspan baseline-shift="sub" font-size="6">t</tspan>, Φ<tspan baseline-shift="sub" font-size="6">t</tspan>, ℋ<tspan baseline-shift="sub" font-size="6">t</tspan>) → η(Φ<tspan baseline-shift="sub" font-size="6">t+1</tspan>) &gt; η(Φ<tspan baseline-shift="sub" font-size="6">t</tspan>)
+    </text>
+    <text x="249" y="750" text-anchor="middle" class="diag-small">Pneumatic Logs (ℋ<tspan baseline-shift="sub" font-size="6">t</tspan>) → Forge → Roof Gantry Refit, Rear Coupling</text>
+  </g>
+
+  <!-- FIGURE 2 (RIGHT): Cartographic Rail-Graph -->
+  <g id="figure-2">
+    <rect x="437" y="568" width="328" height="194" fill="#f8f2e4" fill-opacity="0.45" stroke="#231d18" stroke-width="1.1"/>
+    <rect x="440" y="571" width="322" height="188" fill="none" stroke="#231d18" stroke-width="0.4"/>
+    <text x="601" y="587" text-anchor="middle" class="diag-title">FIG. 2. — CARTOGRAPHIC RAIL-GRAPH G<tspan baseline-shift="sub" font-size="6.5">t</tspan></text>
+
+    <!-- Edges -->
+    <line x1="468" y1="676" x2="528" y2="676" stroke="#231d18" stroke-width="1.5" marker-end="url(#arrowInk)"/>
+    <line x1="540" y1="670" x2="606" y2="622" stroke="#231d18" stroke-width="1.8" marker-end="url(#arrowInk)"/>
+    <line x1="542" y1="673" x2="608" y2="625" stroke="#231d18" stroke-width="0.6"/>
+    <text x="562" y="638" class="diag-small" font-style="italic">Π<tspan baseline-shift="sub" font-size="6">12</tspan></text>
+
+    <line x1="542" y1="676" x2="612" y2="676" stroke="#231d18" stroke-width="1.2" marker-end="url(#arrowInk)"/>
+    <text x="577" y="670" class="diag-small" font-style="italic">Π<tspan baseline-shift="sub" font-size="6">13</tspan></text>
+
+    <line x1="540" y1="681" x2="603" y2="718" stroke="#231d18" stroke-width="0.7" stroke-dasharray="2,2.5" marker-end="url(#arrowInk)"/>
+    <text x="560" y="711" class="diag-small" font-style="italic">w &lt; ε</text>
+
+    <line x1="619" y1="617" x2="695" y2="627" stroke="#231d18" stroke-width="1.8" marker-end="url(#arrowInk)"/>
+    <line x1="619" y1="620" x2="695" y2="630" stroke="#231d18" stroke-width="0.6"/>
+    <text x="653" y="611" text-anchor="middle" class="diag-small">Double-Track (J↑)</text>
+
+    <line x1="624" y1="671" x2="696" y2="633" stroke="#231d18" stroke-width="1.1" marker-end="url(#arrowInk)"/>
+
+    <line x1="625" y1="679" x2="698" y2="704" stroke="#231d18" stroke-width="1.2" stroke-dasharray="5,2.5" marker-end="url(#arrowInk)"/>
+    <text x="665" y="704" text-anchor="middle" class="diag-small" font-style="italic">E<tspan baseline-shift="sub" font-size="6">new</tspan></text>
+
+    <line x1="615" y1="722" x2="665" y2="730" stroke="#231d18" stroke-width="0.5" stroke-dasharray="1.5,3"/>
+    <text x="646" y="737" text-anchor="middle" class="diag-small">Pruned</text>
+
+    <line x1="690" y1="598" x2="690" y2="736" stroke="#231d18" stroke-width="0.5" stroke-dasharray="3,3" opacity="0.5"/>
+    <text x="726" y="608" text-anchor="middle" class="diag-small" font-style="italic">Terra Incognita</text>
+
+    <!-- Vertices -->
+    <circle cx="462" cy="676" r="5" fill="#f7efe0" stroke="#231d18" stroke-width="1.1"/>
+    <text x="462" y="692" text-anchor="middle" class="diag-label">v<tspan baseline-shift="sub" font-size="7">0</tspan></text>
+
+    <circle cx="535" cy="676" r="6.5" fill="#f7efe0" stroke="#231d18" stroke-width="1.4"/>
+    <circle cx="535" cy="676" r="2.2" fill="#231d18"/>
+    <text x="535" y="693" text-anchor="middle" class="diag-label" font-weight="bold">v<tspan baseline-shift="sub" font-size="7">1</tspan></text>
+
+    <circle cx="613" cy="618" r="5.5" fill="#f7efe0" stroke="#231d18" stroke-width="1.2"/>
+    <text x="613" y="608" text-anchor="middle" class="diag-label">v<tspan baseline-shift="sub" font-size="7">2</tspan></text>
+
+    <circle cx="619" cy="676" r="5.5" fill="#f7efe0" stroke="#231d18" stroke-width="1.2"/>
+    <text x="619" y="692" text-anchor="middle" class="diag-label">v<tspan baseline-shift="sub" font-size="7">3</tspan></text>
+
+    <circle cx="609" cy="721" r="5" fill="#f7efe0" stroke="#231d18" stroke-width="0.9"/>
+    <text x="609" y="736" text-anchor="middle" class="diag-label">v<tspan baseline-shift="sub" font-size="7">4</tspan></text>
+
+    <circle cx="703" cy="628" r="5.5" fill="#f7efe0" stroke="#231d18" stroke-width="1.2"/>
+    <text x="716" y="632" class="diag-label">v<tspan baseline-shift="sub" font-size="7">5</tspan></text>
+
+    <circle cx="705" cy="706" r="5.2" fill="#f7efe0" stroke="#231d18" stroke-width="1" stroke-dasharray="2,1.5"/>
+    <text x="718" y="710" class="diag-label">v<tspan baseline-shift="sub" font-size="7">6</tspan></text>
+
+    <text x="601" y="750" text-anchor="middle" class="diag-small">Equations (2), (3) — Plastic Network Topology</text>
+  </g>
+
+  <!-- Captions beneath Figures 1 & 2 -->
+  <text x="85" y="778" class="ink caption">
+    <tspan font-weight="bold" font-style="normal">Fig. 1.</tspan> — Consist 𝒞<tspan baseline-shift="sub" font-size="7.5">t</tspan> (<tspan font-style="normal">c<tspan baseline-shift="sub" font-size="7">M</tspan>, c<tspan baseline-shift="sub" font-size="7">S</tspan>, c<tspan baseline-shift="sub" font-size="7">F</tspan></tspan>) hauled by engine Φ<tspan baseline-shift="sub" font-size="7.5">t</tspan> with bow boom.
+  </text>
+  <text x="85" y="793" class="ink caption">
+    Pneumatic tubes pipe logs ℋ<tspan baseline-shift="sub" font-size="7.5">t</tspan> back to Forge (<tspan font-style="normal">c<tspan baseline-shift="sub" font-size="7">F</tspan></tspan>); an overhead roof
+  </text>
+  <text x="85" y="808" class="ink caption">
+    gantry carries refits ℜ forward while new cars (<tspan font-style="normal">+c*</tspan>) couple to the rear.
+  </text>
+
+  <text x="437" y="778" class="ink caption">
+    <tspan font-weight="bold" font-style="normal">Fig. 2.</tspan> — Dynamic graph <tspan font-style="normal">G<tspan baseline-shift="sub" font-size="7.5">t</tspan></tspan>. Signal-boxes route via Π<tspan baseline-shift="sub" font-size="7.5">vu</tspan>;
+  </text>
+  <text x="437" y="793" class="ink caption">
+    heavy flux <tspan font-style="normal">J</tspan> double-tracks mainlines (<tspan font-style="normal">v<tspan baseline-shift="sub" font-size="7">1</tspan>→v<tspan baseline-shift="sub" font-size="7">2</tspan>→v<tspan baseline-shift="sub" font-size="7">5</tspan></tspan>), vanguard
+  </text>
+  <text x="437" y="808" class="ink caption">
+    crews spike <tspan font-style="normal">E<tspan baseline-shift="sub" font-size="7.5">new</tspan></tspan> to <tspan font-style="normal">v<tspan baseline-shift="sub" font-size="7">6</tspan></tspan>, and idle spurs (<tspan font-style="normal">w &lt; ε</tspan>) corrode away.
+  </text>
+
+  <!-- Continuation Paragraph into Page II -->
+  <line x1="85" y1="830" x2="765" y2="830" stroke="#231d18" stroke-width="0.5" opacity="0.45"/>
+
+  <text x="103" y="858" class="ink body">
+    Equations (1)–(4) establish how a solitary locomotive turns local switch decisions into adaptive
+  </text>
+  <text x="85" y="878" class="ink body">
+    cartography. At every signal-box, transition odds depend only on the junction's outgoing rails and the
+  </text>
+  <text x="85" y="898" class="ink body">
+    present mechanical state of the train; yet because carriages retain punched route-cards and refit their
+  </text>
+  <text x="85" y="918" class="ink body">
+    own valves in motion, simple Markov transitions yield persistent long-range exploration. In § 2 overleaf
+  </text>
+  <text x="85" y="938" class="ink body">
+    we classify the five standard foundry carriages, formulate Classification Yard union and shunting, and
+  </text>
+  <text x="85" y="958" class="ink body">
+    derive the geodesic speed advantage attained upon double-tracked mainlines.
+  </text>
+
+  <text x="765" y="996" text-anchor="end" class="catch">§ 2. Modular Rolling Stock… [p. 413]</text>
+
+  <!-- Footer & Printer's Signature -->
+  <text x="85" y="1042" class="ink footer">MCMVI.</text>
+  <text x="425" y="1042" text-anchor="middle" class="ink footer">— 412 —</text>
+  <text x="765" y="1042" text-anchor="end" class="ink footer">3 F</text>
+</svg>

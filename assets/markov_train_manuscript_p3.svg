@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" width="850" height="1100" role="img" aria-labelledby="ms3-title ms3-desc">
+  <title id="ms3-title">IX. On the Markov Train — Philosophical Transactions (1906), Page III</title>
+  <desc id="ms3-desc">Page 414 of the 1906 Royal Society memoir by Gake Jarrison, Esq., F.R.S., presenting Section 4 on Geographic Relief, Equation (7), Figure 4 Alpine Inland Sea Survey, and Section 5 on Cognitive Yield and Equation (8).</desc>
+  <defs>
+    <!-- Aged rag paper -->
+    <radialGradient id="paperGrad3" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#f7efe0"/>
+      <stop offset="70%" stop-color="#efe3ca"/>
+      <stop offset="100%" stop-color="#dfd0b0"/>
+    </radialGradient>
+
+    <filter id="paperGrain3" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.45
+        0 0 0 0 0.35
+        0 0 0 0 0.22
+        0 0 0 0.055 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+
+    <!-- Engraved horizontal water hachure pattern for Lake Carnot -->
+    <pattern id="lakeHatch" width="8" height="5" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="2.5" x2="8" y2="2.5" stroke="#1f4959" stroke-width="0.55" opacity="0.32"/>
+    </pattern>
+
+    <style>
+      .ink { fill: #231d18; font-family: "Baskerville", "Times New Roman", "STIX Two Text", Georgia, serif; }
+      .ink-muted { fill: #4a3f35; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+      .running-head { font-size: 11px; letter-spacing: 1.8px; }
+      .sub-head { font-size: 11.4px; letter-spacing: 1.8px; font-weight: bold; }
+      .body { font-size: 12.6px; }
+      .eq-note { font-size: 11.4px; font-style: italic; fill: #3b3129; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+      .eq { font-size: 12.8px; }
+      .caption { font-size: 10.3px; font-style: italic; }
+      .diag-title { font-size: 9.4px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; font-weight: bold; letter-spacing: 0.9px; }
+      .diag-label { font-size: 9.2px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; }
+      .diag-small { font-size: 8.2px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #3b3129; }
+      .water-lbl { font-size: 10.5px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #173845; font-style: italic; font-weight: bold; }
+      .mtn-lbl { font-size: 9.6px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #3b2e22; font-style: italic; font-weight: bold; }
+      .footer { font-size: 11px; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+
+  <!-- Paper Sheet & Grain -->
+  <rect x="0" y="0" width="850" height="1100" fill="url(#paperGrad3)"/>
+  <rect x="0" y="0" width="850" height="1100" fill="#8b6f47" filter="url(#paperGrain3)" opacity="0.65"/>
+  <rect x="0" y="0" width="850" height="1100" fill="none" stroke="#c8b48e" stroke-width="18" opacity="0.35"/>
+
+  <!-- Subtle Foxing Marks -->
+  <circle cx="128" cy="182" r="2.0" fill="#8d724c" opacity="0.14"/>
+  <circle cx="722" cy="340" r="1.8" fill="#8d724c" opacity="0.14"/>
+  <circle cx="144" cy="872" r="2.1" fill="#8d724c" opacity="0.13"/>
+
+  <!-- Outer Print Margin Rule -->
+  <rect x="50" y="46" width="750" height="1008" fill="none" stroke="#231d18" stroke-width="0.6" opacity="0.22"/>
+
+  <!-- Running Header (Recto) -->
+  <text x="85" y="76" class="ink running-head">VOL. CCVI.—SER. A.</text>
+  <text x="425" y="76" text-anchor="middle" class="ink running-head">PHILOSOPHICAL TRANSACTIONS.</text>
+  <text x="765" y="76" text-anchor="end" class="ink running-head">414</text>
+  <line x1="85" y1="84" x2="765" y2="84" stroke="#231d18" stroke-width="1.1"/>
+  <line x1="85" y1="87" x2="765" y2="87" stroke="#231d18" stroke-width="0.45"/>
+
+  <!-- § 4. GEOGRAPHIC RELIEF -->
+  <text x="425" y="118" text-anchor="middle" class="ink sub-head">§ 4.&#160; GEOGRAPHIC RELIEF.</text>
+
+  <text x="103" y="144" class="ink body">
+    Why do inland waters (Ω<tspan baseline-shift="sub" font-size="8">sea</tspan>) and sheer alpine massifs (Ω<tspan baseline-shift="sub" font-size="8">alpine</tspan>) appear upon the survey sheet? To a
+  </text>
+  <text x="85" y="164" class="ink body">
+    bounded observer, the conservation barriers and forbidden states of physical law present themselves as
+  </text>
+  <text x="85" y="184" class="ink body">
+    impassable geography Ω = Ω<tspan baseline-shift="sub" font-size="8">sea</tspan> ∪ Ω<tspan baseline-shift="sub" font-size="8">alpine</tspan>. Just as <tspan font-style="italic">Lake Carnot</tspan> bars thermodynamic excess and <tspan font-style="italic">Mt. Laplace</tspan>
+  </text>
+  <text x="85" y="204" class="ink body">
+    bounds mechanical determinism, rails carve only the allowable causal trajectories of Nature:
+  </text>
+
+  <!-- Eq (7) -->
+  <text x="85" y="232" class="eq-note">Constrained track-laying admissible only across unobstructed land segments <tspan font-style="normal">(v, u*)</tspan>:</text>
+  <text x="412" y="256" text-anchor="middle" class="ink eq">
+    <tspan font-style="italic">E</tspan><tspan baseline-shift="sub" font-size="8.5">new</tspan>(𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>) ⊆ { (<tspan font-style="italic">v</tspan>, <tspan font-style="italic">u</tspan>*) : seg(<tspan font-style="italic">v</tspan>, <tspan font-style="italic">u</tspan>*) ∩ Ω = ∅ }, &#160;&#160;&#160;&#160; <tspan font-style="italic">G</tspan><tspan baseline-shift="sub" font-size="8.5">t+1</tspan> ∩ (Ω<tspan baseline-shift="sub" font-size="8">sea</tspan> ∪ Ω<tspan baseline-shift="sub" font-size="8">alpine</tspan>) = ∅.
+  </text>
+  <text x="765" y="256" text-anchor="end" class="ink eq">(7)</text>
+
+  <!-- FIGURE 4: ALPINE INLAND SEA SURVEY (y=282..546) -->
+  <g id="figure-4">
+    <rect x="85" y="282" width="680" height="264" fill="#f8f2e4" fill-opacity="0.52" stroke="#231d18" stroke-width="1.15"/>
+    <rect x="88" y="285" width="674" height="258" fill="none" stroke="#231d18" stroke-width="0.4"/>
+    <text x="425" y="303" text-anchor="middle" class="diag-title">FIG. 4. — ALPINE INLAND SEA SURVEY</text>
+
+    <!-- Faint Graticule -->
+    <line x1="220" y1="312" x2="220" y2="534" stroke="#231d18" stroke-width="0.35" opacity="0.18"/>
+    <line x1="390" y1="312" x2="390" y2="534" stroke="#231d18" stroke-width="0.35" opacity="0.18"/>
+    <line x1="560" y1="312" x2="560" y2="534" stroke="#231d18" stroke-width="0.35" opacity="0.18"/>
+    <line x1="98" y1="386" x2="752" y2="386" stroke="#231d18" stroke-width="0.35" opacity="0.18"/>
+    <line x1="98" y1="468" x2="752" y2="468" stroke="#231d18" stroke-width="0.35" opacity="0.18"/>
+
+    <!-- Coal Seam Contour Basins (brass dashed ellipses) -->
+    <ellipse cx="148" cy="356" rx="28" ry="18" fill="#8a5d1c" fill-opacity="0.09" stroke="#8a5d1c" stroke-width="0.7" stroke-dasharray="3,2"/>
+    <ellipse cx="148" cy="356" rx="15" ry="9" fill="none" stroke="#8a5d1c" stroke-width="0.55"/>
+    <ellipse cx="432" cy="436" rx="30" ry="20" fill="#8a5d1c" fill-opacity="0.09" stroke="#8a5d1c" stroke-width="0.7" stroke-dasharray="3,2"/>
+    <ellipse cx="696" cy="414" rx="32" ry="20" fill="#8a5d1c" fill-opacity="0.09" stroke="#8a5d1c" stroke-width="0.7" stroke-dasharray="3,2"/>
+    <ellipse cx="696" cy="414" rx="17" ry="10" fill="none" stroke="#8a5d1c" stroke-width="0.55"/>
+
+    <!-- Lake Carnot (Ω_sea): Prussian wash + horizontal engraving hatch + coastal ripples -->
+    <path d="M238,390 C252,362 308,354 348,370 C382,384 394,418 378,448 C362,478 308,488 264,474 C228,462 222,420 238,390 Z" fill="#9bc2c8" fill-opacity="0.42" stroke="#1f4959" stroke-width="1.35"/>
+    <path d="M238,390 C252,362 308,354 348,370 C382,384 394,418 378,448 C362,478 308,488 264,474 C228,462 222,420 238,390 Z" fill="url(#lakeHatch)"/>
+    <path d="M248,395 C260,372 308,366 342,379 C370,390 380,418 368,442 C354,468 308,476 271,464 C240,454 235,420 248,395 Z" fill="none" stroke="#1f4959" stroke-width="0.6" opacity="0.55"/>
+    <text x="308" y="422" text-anchor="middle" class="water-lbl">Lake Carnot</text>
+    <text x="308" y="435" text-anchor="middle" class="diag-small" fill="#173845">Ω<tspan baseline-shift="sub" font-size="6">sea</tspan></text>
+
+    <!-- Mt. Laplace (North Alpine Massif) — expanded outline so label sits cleanly inside -->
+    <path d="M492,344 C514,318 594,316 628,342 C646,356 638,398 602,404 C562,410 510,404 492,384 C484,374 484,354 492,344 Z" fill="#c7b292" fill-opacity="0.34" stroke="#4a3a2a" stroke-width="0.9" stroke-dasharray="4,2.5"/>
+    <!-- Engraved Alpine Peaks on Mt. Laplace -->
+    <polygon points="528,370 544,342 545,370" fill="#efe2c7" stroke="#3b2e22" stroke-width="0.8"/>
+    <polygon points="544,342 561,370 545,370" fill="#6f5a44" fill-opacity="0.6" stroke="#3b2e22" stroke-width="0.8"/>
+    <polygon points="554,374 574,334 576,374" fill="#efe2c7" stroke="#3b2e22" stroke-width="0.9"/>
+    <polygon points="574,334 594,374 576,374" fill="#6f5a44" fill-opacity="0.6" stroke="#3b2e22" stroke-width="0.9"/>
+    <polygon points="584,371 600,346 601,371" fill="#efe2c7" stroke="#3b2e22" stroke-width="0.8"/>
+    <polygon points="600,346 616,371 601,371" fill="#6f5a44" fill-opacity="0.6" stroke="#3b2e22" stroke-width="0.8"/>
+    <text x="564" y="391" text-anchor="middle" class="mtn-lbl">Mt. Laplace (Ω<tspan baseline-shift="sub" font-size="6">alpine</tspan>)</text>
+
+    <!-- Southern Alps (South Alpine Massif) — expanded outline so label sits cleanly inside -->
+    <path d="M518,472 C542,452 612,452 640,472 C654,484 648,522 616,530 C578,538 532,530 516,510 C508,500 510,482 518,472 Z" fill="#c7b292" fill-opacity="0.34" stroke="#4a3a2a" stroke-width="0.9" stroke-dasharray="4,2.5"/>
+    <polygon points="548,497 564,469 565,497" fill="#efe2c7" stroke="#3b2e22" stroke-width="0.8"/>
+    <polygon points="564,469 582,497 565,497" fill="#6f5a44" fill-opacity="0.6" stroke="#3b2e22" stroke-width="0.8"/>
+    <polygon points="578,500 596,466 597,500" fill="#efe2c7" stroke="#3b2e22" stroke-width="0.9"/>
+    <polygon points="596,466 616,500 597,500" fill="#6f5a44" fill-opacity="0.6" stroke="#3b2e22" stroke-width="0.9"/>
+    <text x="582" y="517" text-anchor="middle" class="mtn-lbl">Southern Alps</text>
+
+    <!-- Coastal Ring & Mountain Pass Railways -->
+    <line x1="186" y1="422" x2="212" y2="352" stroke="#231d18" stroke-width="1.35"/>
+    <line x1="212" y1="352" x2="322" y2="338" stroke="#231d18" stroke-width="1.35"/>
+    <!-- Double-Track Busy Isthmus Corridor -->
+    <line x1="322" y1="336" x2="424" y2="368" stroke="#231d18" stroke-width="1.6"/>
+    <line x1="321" y1="340" x2="422" y2="372" stroke="#231d18" stroke-width="0.7"/>
+    <line x1="424" y1="370" x2="432" y2="436" stroke="#231d18" stroke-width="1.6"/>
+    <line x1="428" y1="370" x2="436" y2="436" stroke="#231d18" stroke-width="0.7"/>
+    <!-- South Coastal Loop -->
+    <line x1="432" y1="436" x2="320" y2="508" stroke="#231d18" stroke-width="1.35"/>
+    <line x1="320" y1="508" x2="210" y2="488" stroke="#231d18" stroke-width="1.35"/>
+    <line x1="210" y1="488" x2="186" y2="422" stroke="#231d18" stroke-width="1.35"/>
+    <!-- Alpine Pass Trunk threading cleanly between Mt. Laplace and Southern Alps -->
+    <line x1="432" y1="434" x2="564" y2="434" stroke="#231d18" stroke-width="1.6"/>
+    <line x1="432" y1="438" x2="564" y2="438" stroke="#231d18" stroke-width="0.7"/>
+    <line x1="564" y1="436" x2="682" y2="422" stroke="#231d18" stroke-width="1.45"/>
+
+    <!-- Frontier Survey Extensions (E_new) avoiding obstacles -->
+    <line x1="212" y1="352" x2="152" y2="356" stroke="#2c5940" stroke-width="1.3" stroke-dasharray="4,2.5"/>
+    <line x1="682" y1="422" x2="722" y2="362" stroke="#2c5940" stroke-width="1.3" stroke-dasharray="4,2.5"/>
+    <text x="720" y="354" text-anchor="middle" class="diag-small" fill="#2c5940" font-style="italic">E<tspan baseline-shift="sub" font-size="6">new</tspan></text>
+
+    <!-- Junction Nodes -->
+    <circle cx="186" cy="422" r="4.8" fill="#f7efe0" stroke="#231d18" stroke-width="1.2"/>
+    <text x="176" y="425" text-anchor="end" class="diag-small">West Shore</text>
+
+    <circle cx="212" cy="352" r="4.4" fill="#f7efe0" stroke="#231d18" stroke-width="1.1"/>
+    <circle cx="322" cy="338" r="4.4" fill="#f7efe0" stroke="#231d18" stroke-width="1.1"/>
+    <text x="322" y="328" text-anchor="middle" class="diag-small">North Shore</text>
+
+    <circle cx="424" cy="370" r="4.4" fill="#f7efe0" stroke="#231d18" stroke-width="1.1"/>
+
+    <!-- Central Pass Classification Roundhouse -->
+    <circle cx="432" cy="436" r="7.5" fill="#f3e5c7" stroke="#231d18" stroke-width="1.4"/>
+    <circle cx="432" cy="436" r="4.0" fill="none" stroke="#8a5d1c" stroke-width="0.8" stroke-dasharray="2,1.5"/>
+    <text x="444" y="458" text-anchor="start" class="diag-small" font-weight="bold">Central Pass Hub</text>
+
+    <circle cx="320" cy="508" r="4.4" fill="#f7efe0" stroke="#231d18" stroke-width="1.1"/>
+    <text x="320" y="522" text-anchor="middle" class="diag-small">South Shore</text>
+    <circle cx="210" cy="488" r="4.4" fill="#f7efe0" stroke="#231d18" stroke-width="1.1"/>
+
+    <circle cx="564" cy="436" r="4.8" fill="#f7efe0" stroke="#231d18" stroke-width="1.2"/>
+    <text x="564" y="424" text-anchor="middle" class="diag-small" font-weight="bold">Alpine Pass</text>
+
+    <circle cx="682" cy="422" r="5" fill="#f7efe0" stroke="#231d18" stroke-width="1.2"/>
+    <text x="682" y="446" text-anchor="middle" class="diag-small">East Terminus</text>
+
+    <!-- Miniature Engraved Compass Rose (Bottom Left) -->
+    <g transform="translate(126, 504)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#231d18" stroke-width="0.6" opacity="0.65"/>
+      <polygon points="0,-16 3,-3 0,-5 -3,-3" fill="#231d18"/>
+      <polygon points="0,16 3,3 0,5 -3,3" fill="#efe4ce" stroke="#231d18" stroke-width="0.6"/>
+      <line x1="-12" y1="0" x2="12" y2="0" stroke="#231d18" stroke-width="0.6"/>
+      <text x="0" y="-19" text-anchor="middle" class="diag-small" font-weight="bold">N</text>
+    </g>
+  </g>
+
+  <!-- Caption for Fig. 4 -->
+  <text x="85" y="564" class="ink caption">
+    <tspan font-weight="bold" font-style="normal">Fig. 4.</tspan> — Physical boundary relief under Eq. (7). Rails ring Lake Carnot (<tspan font-style="normal">Ω<tspan baseline-shift="sub" font-size="7">sea</tspan></tspan>), double-track the Central Isthmus,
+  </text>
+  <text x="85" y="579" class="ink caption">
+    and thread the saddle between Mt. Laplace and the Southern Alps (<tspan font-style="normal">Ω<tspan baseline-shift="sub" font-size="7">alpine</tspan></tspan>) toward eastern energy seams.
+  </text>
+
+  <!-- § 5. COGNITIVE YIELD -->
+  <line x1="85" y1="604" x2="765" y2="604" stroke="#231d18" stroke-width="0.5" opacity="0.45"/>
+  <text x="425" y="628" text-anchor="middle" class="ink sub-head">§ 5.&#160; COGNITIVE YIELD.</text>
+
+  <text x="103" y="656" class="ink body">
+    All four pillars—energy flux (<tspan font-style="italic">J</tspan>), emergent geometry (<tspan font-style="italic">G</tspan><tspan baseline-shift="sub" font-size="8.5">t</tspan>, <tspan font-style="italic">d</tspan>τ), conservation relief (Ω), and modular
+  </text>
+  <text x="85" y="676" class="ink body">
+    observers (𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>)—unite under a single variational measure. Integrating efficiency η(Φ<tspan baseline-shift="sub" font-size="8.5">τ</tspan>), consist dimension
+  </text>
+  <text x="85" y="696" class="ink body">
+    dim(𝒞<tspan baseline-shift="sub" font-size="8.5">τ</tspan>), and discovery gain Δ<tspan font-style="italic">I</tspan><tspan baseline-shift="sub" font-size="8.5">τ</tspan>(<tspan font-style="italic">G</tspan><tspan baseline-shift="sub" font-size="8.5">τ</tspan>) defines the cumulative <tspan font-style="italic">Cognitive Yield</tspan> 𝒦(𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>):
+  </text>
+
+  <!-- Eq (8) -->
+  <text x="412" y="732" text-anchor="middle" class="ink eq">
+    𝒦(𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan>) = ∑<tspan baseline-shift="sub" font-size="8.5">τ=0</tspan><tspan baseline-shift="super" font-size="8.5">t</tspan> &#160;η(Φ<tspan baseline-shift="sub" font-size="8.5">τ</tspan>) · dim(𝒞<tspan baseline-shift="sub" font-size="8.5">τ</tspan>) · Δ<tspan font-style="italic">I</tspan><tspan baseline-shift="sub" font-size="8.5">τ</tspan>(<tspan font-style="italic">G</tspan><tspan baseline-shift="sub" font-size="8.5">τ</tspan>), &#160;&#160;&#160;&#160; lim<tspan baseline-shift="sub" font-size="8.5">t→∞</tspan> (<tspan font-style="italic">d</tspan>𝒦 / <tspan font-style="italic">dt</tspan>) &gt; 0.
+  </text>
+  <text x="765" y="732" text-anchor="end" class="ink eq">(8)</text>
+
+  <!-- Concluding Paragraphs -->
+  <text x="103" y="770" class="ink body">
+    Under this single law, physics, biology, and mind cease to occupy separate ledgers. Energy enters as
+  </text>
+  <text x="85" y="790" class="ink body">
+    seam potential; space and proper time emerge from double-tracked rails curving around the forbidden
+  </text>
+  <text x="85" y="810" class="ink body">
+    relief Ω of natural law; Darwinian adaptation unfolds as consists refit boilers against shifting seams,
+  </text>
+  <text x="85" y="830" class="ink body">
+    fuse at roundhouses into wider minds, and surrender barren spurs to rust so iron returns to active lines.
+  </text>
+
+  <text x="103" y="864" class="ink body">
+    A unified theory of Nature must therefore include the observer that charts it. Consciousness is neither
+  </text>
+  <text x="85" y="884" class="ink body">
+    a passive spectator nor a lone point upon fixed rails: it is a self-amplifying railway whose pursuit of
+  </text>
+  <text x="85" y="904" class="ink body">
+    positive Cognitive Yield continuously co-forges both the mind that reasons and the physical geometry over
+  </text>
+  <text x="85" y="924" class="ink body">
+    which all matter, inference, and time unfold.
+  </text>
+
+  <!-- End Printer's Flourish -->
+  <line x1="345" y1="966" x2="505" y2="966" stroke="#231d18" stroke-width="0.75"/>
+  <circle cx="425" cy="966" r="2.0" fill="#231d18"/>
+  <circle cx="408" cy="966" r="1.0" fill="#231d18"/>
+  <circle cx="442" cy="966" r="1.0" fill="#231d18"/>
+
+  <!-- Footer & Printer's Signature -->
+  <text x="85" y="1042" class="ink footer">MCMVI.</text>
+  <text x="425" y="1042" text-anchor="middle" class="ink footer">— 414 —</text>
+  <text x="765" y="1042" text-anchor="end" class="ink footer">3 F 3</text>
+</svg>

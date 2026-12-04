@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" width="850" height="1100" role="img" aria-labelledby="ms2-title ms2-desc">
+  <title id="ms2-title">IX. On the Markov Train — Philosophical Transactions (1906), Page II</title>
+  <desc id="ms2-desc">Page 413 of the 1906 Royal Society memoir by Gake Jarrison, Esq., F.R.S., presenting Table I of the five carriage classes, Equation (5) for Classification Yard composition, Figure 3, and Section 3 on Proper Steam-Time and Equation (6).</desc>
+  <defs>
+    <!-- Aged rag paper -->
+    <radialGradient id="paperGrad2" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#f7efe0"/>
+      <stop offset="70%" stop-color="#efe3ca"/>
+      <stop offset="100%" stop-color="#dfd0b0"/>
+    </radialGradient>
+
+    <filter id="paperGrain2" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.45
+        0 0 0 0 0.35
+        0 0 0 0 0.22
+        0 0 0 0.055 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#231d18"/>
+    </marker>
+
+    <style>
+      .ink { fill: #231d18; font-family: "Baskerville", "Times New Roman", "STIX Two Text", Georgia, serif; }
+      .ink-muted { fill: #4a3f35; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+      .running-head { font-size: 11px; letter-spacing: 1.8px; }
+      .sub-head { font-size: 11.4px; letter-spacing: 1.8px; font-weight: bold; }
+      .body { font-size: 12.6px; }
+      .eq-note { font-size: 11.4px; font-style: italic; fill: #3b3129; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+      .eq { font-size: 12.8px; }
+      .caption { font-size: 10.3px; font-style: italic; }
+      .tbl-title { font-size: 9.8px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; font-weight: bold; letter-spacing: 1.2px; }
+      .tbl-head { font-size: 10.4px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; font-weight: bold; }
+      .tbl-cell { font-size: 10.6px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; }
+      .diag-title { font-size: 9.4px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; font-weight: bold; letter-spacing: 0.9px; }
+      .diag-label { font-size: 9.4px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #231d18; }
+      .diag-small { font-size: 8.3px; font-family: "Baskerville", "Times New Roman", Georgia, serif; fill: #3b3129; }
+      .footer { font-size: 11px; letter-spacing: 1.2px; }
+      .catch { font-size: 10.5px; font-style: italic; fill: #4a3f35; font-family: "Baskerville", "Times New Roman", Georgia, serif; }
+    </style>
+  </defs>
+
+  <!-- Paper Sheet & Grain -->
+  <rect x="0" y="0" width="850" height="1100" fill="url(#paperGrad2)"/>
+  <rect x="0" y="0" width="850" height="1100" fill="#8b6f47" filter="url(#paperGrain2)" opacity="0.65"/>
+  <rect x="0" y="0" width="850" height="1100" fill="none" stroke="#c8b48e" stroke-width="18" opacity="0.35"/>
+
+  <!-- Subtle Foxing Marks -->
+  <circle cx="718" cy="148" r="2.0" fill="#8d724c" opacity="0.14"/>
+  <circle cx="122" cy="412" r="1.7" fill="#8d724c" opacity="0.15"/>
+  <circle cx="734" cy="836" r="2.2" fill="#8d724c" opacity="0.13"/>
+
+  <!-- Outer Print Margin Rule -->
+  <rect x="50" y="46" width="750" height="1008" fill="none" stroke="#231d18" stroke-width="0.6" opacity="0.22"/>
+
+  <!-- Running Header (Verso) -->
+  <text x="85" y="76" class="ink running-head">413</text>
+  <text x="425" y="76" text-anchor="middle" class="ink running-head">MR. G. JARRISON ON THE MARKOV TRAIN.</text>
+  <text x="765" y="76" text-anchor="end" class="ink running-head">[1906]</text>
+  <line x1="85" y1="84" x2="765" y2="84" stroke="#231d18" stroke-width="1.1"/>
+  <line x1="85" y1="87" x2="765" y2="87" stroke="#231d18" stroke-width="0.45"/>
+
+  <!-- § 2. MODULAR ROLLING STOCK -->
+  <text x="425" y="118" text-anchor="middle" class="ink sub-head">§ 2.&#160; MODULAR ROLLING STOCK.</text>
+
+  <text x="103" y="144" class="ink body">
+    Each consist 𝒯<tspan baseline-shift="sub" font-size="8.5">t</tspan> acts as a bounded conscious observer—a rolling Monad whose brass gauges register
+  </text>
+  <text x="85" y="164" class="ink body">
+    Nature through five standard carriage classes (Table I), uniting at yards into wider composite minds.
+  </text>
+
+  <!-- TABLE I: FIVE CARRIAGE CLASSES (y=184..376) -->
+  <g id="table-1">
+    <text x="425" y="196" text-anchor="middle" class="tbl-title">TABLE I. — CARRIAGE CLASSES</text>
+    <line x1="85" y1="205" x2="765" y2="205" stroke="#231d18" stroke-width="1.3"/>
+    <line x1="85" y1="208" x2="765" y2="208" stroke="#231d18" stroke-width="0.45"/>
+
+    <!-- Header Row -->
+    <text x="95" y="225" class="tbl-head">Class</text>
+    <text x="165" y="225" class="tbl-head">Designation</text>
+    <text x="315" y="225" class="tbl-head">Mechanical Hardware</text>
+    <text x="530" y="225" class="tbl-head">Dynamical Role</text>
+    <line x1="85" y1="233" x2="765" y2="233" stroke="#231d18" stroke-width="0.9"/>
+
+    <!-- Row 1: c_M -->
+    <text x="95" y="254" class="tbl-cell" font-weight="bold">c<tspan baseline-shift="sub" font-size="7.5">M</tspan> · M</text>
+    <text x="165" y="254" class="tbl-cell">Logic Mill</text>
+    <text x="315" y="254" class="tbl-cell">Differential brass gear columns</text>
+    <text x="530" y="254" class="tbl-cell">Sharpens selectivity β in Eq. (2)</text>
+    <line x1="85" y1="264" x2="765" y2="264" stroke="#231d18" stroke-width="0.35" opacity="0.5"/>
+
+    <!-- Row 2: c_S -->
+    <text x="95" y="284" class="tbl-cell" font-weight="bold">c<tspan baseline-shift="sub" font-size="7.5">S</tspan> · S</text>
+    <text x="165" y="284" class="tbl-cell">Memory Vault</text>
+    <text x="315" y="284" class="tbl-cell">Punched brass route-card drums</text>
+    <text x="530" y="284" class="tbl-cell">Penalizes backtracking on loops</text>
+    <line x1="85" y1="294" x2="765" y2="294" stroke="#231d18" stroke-width="0.35" opacity="0.5"/>
+
+    <!-- Row 3: c_V -->
+    <text x="95" y="314" class="tbl-cell" font-weight="bold">c<tspan baseline-shift="sub" font-size="7.5">V</tspan> · V</text>
+    <text x="165" y="314" class="tbl-cell">Vanguard Surveyor</text>
+    <text x="315" y="314" class="tbl-cell">Theodolite turret, sleeper deck</text>
+    <text x="530" y="314" class="tbl-cell">Spikes frontier rails E<tspan baseline-shift="sub" font-size="7.5">new</tspan> in Eq. (3)</text>
+    <line x1="85" y1="324" x2="765" y2="324" stroke="#231d18" stroke-width="0.35" opacity="0.5"/>
+
+    <!-- Row 4: c_F -->
+    <text x="95" y="344" class="tbl-cell" font-weight="bold">c<tspan baseline-shift="sub" font-size="7.5">F</tspan> · F</text>
+    <text x="165" y="344" class="tbl-cell">Auto-Forge Foundry</text>
+    <text x="315" y="344" class="tbl-cell">Cupola furnace, overhead gantry</text>
+    <text x="530" y="344" class="tbl-cell">Fires refit ℜ in Eq. (4); casts +c*</text>
+    <line x1="85" y1="354" x2="765" y2="354" stroke="#231d18" stroke-width="0.35" opacity="0.5"/>
+
+    <!-- Row 5: c_R -->
+    <text x="95" y="374" class="tbl-cell" font-weight="bold">c<tspan baseline-shift="sub" font-size="7.5">R</tspan> · R</text>
+    <text x="165" y="374" class="tbl-cell">Monad Relay</text>
+    <text x="315" y="374" class="tbl-cell">Pneumatic bridge, lock coupler</text>
+    <text x="530" y="374" class="tbl-cell">Enables fusion (⊕), shunting (⊖)</text>
+
+    <line x1="85" y1="385" x2="765" y2="385" stroke="#231d18" stroke-width="1.1"/>
+  </g>
+
+  <!-- Eq (5) Yard Fusion & Fission -->
+  <text x="85" y="414" class="eq-note">Classification Yard fusion (⊕) combining two Relay-equipped consists, followed by vanguard scout fission (⊖):</text>
+  <text x="412" y="438" text-anchor="middle" class="ink eq">
+    𝒯<tspan baseline-shift="sub" font-size="8.5">A</tspan> ⊕ 𝒯<tspan baseline-shift="sub" font-size="8.5">B</tspan> = (<tspan font-style="italic">v</tspan><tspan baseline-shift="sub" font-size="8.5">h</tspan>, 𝒞<tspan baseline-shift="sub" font-size="8.5">A</tspan> ⊕ 𝒞<tspan baseline-shift="sub" font-size="8.5">B</tspan>, max(Φ<tspan baseline-shift="sub" font-size="8.5">A</tspan>, Φ<tspan baseline-shift="sub" font-size="8.5">B</tspan>) + δΦ), &#160;&#160;&#160; 𝒯 ⊖ 𝒞<tspan baseline-shift="sub" font-size="8">scout</tspan> → (𝒯<tspan baseline-shift="sub" font-size="8">main</tspan>, 𝒯<tspan baseline-shift="sub" font-size="8">scout</tspan>).
+  </text>
+  <text x="765" y="438" text-anchor="end" class="ink eq">(5)</text>
+
+  <!-- FIGURE 3: CLASSIFICATION YARD (y=462..710) -->
+  <g id="figure-3">
+    <rect x="85" y="462" width="680" height="248" fill="#f8f2e4" fill-opacity="0.45" stroke="#231d18" stroke-width="1.15"/>
+    <rect x="88" y="465" width="674" height="242" fill="none" stroke="#231d18" stroke-width="0.4"/>
+    <text x="425" y="483" text-anchor="middle" class="diag-title">FIG. 3. — CLASSIFICATION YARD</text>
+
+    <!-- Yard Boundary Box (Central Roundhouse Apron) -->
+    <rect x="295" y="514" width="260" height="148" fill="#efe3ca" fill-opacity="0.52" stroke="#231d18" stroke-width="0.7" stroke-dasharray="4,3"/>
+    <text x="425" y="508" text-anchor="middle" class="diag-small" font-weight="bold">CENTRAL ASSEMBLY TRACK (v<tspan baseline-shift="sub" font-size="6">h</tspan>)</text>
+
+    <!-- West Approach Sidings (Upper A & Lower B) converging at Merge Switch (x=282, y=590) -->
+    <!-- Upper Approach A -->
+    <path d="M100,548 L224,548 Q256,548 282,590" fill="none" stroke="#231d18" stroke-width="1.5"/>
+    <path d="M100,552 L224,552 Q254,552 280,594" fill="none" stroke="#231d18" stroke-width="0.6"/>
+    <!-- Lower Approach B -->
+    <path d="M100,632 L224,632 Q256,632 282,590" fill="none" stroke="#231d18" stroke-width="1.5"/>
+    <path d="M100,636 L224,636 Q254,636 280,594" fill="none" stroke="#231d18" stroke-width="0.6"/>
+
+    <!-- Central Assembly Mainline (x=282..568, y=590) -->
+    <line x1="282" y1="590" x2="568" y2="590" stroke="#231d18" stroke-width="1.8"/>
+    <line x1="282" y1="594" x2="568" y2="594" stroke="#231d18" stroke-width="0.75"/>
+
+    <!-- East Split Switch (x=568, y=590) diverging to Express Mainline & NE Scout Branch -->
+    <!-- Upper NE Scout Branch -->
+    <path d="M568,590 Q596,544 636,544 L750,544" fill="none" stroke="#231d18" stroke-width="1.3" stroke-dasharray="5,2.5"/>
+    <!-- Lower East Mainline Express -->
+    <path d="M568,590 Q596,626 636,626 L750,626" fill="none" stroke="#231d18" stroke-width="1.6"/>
+    <path d="M568,594 Q594,630 636,630 L750,630" fill="none" stroke="#231d18" stroke-width="0.6"/>
+
+    <!-- Merge & Split Switch Points (labels tucked cleanly in open interior wedge) -->
+    <circle cx="282" cy="590" r="5" fill="#f7efe0" stroke="#231d18" stroke-width="1.3"/>
+    <circle cx="282" cy="590" r="1.8" fill="#231d18"/>
+    <text x="271" y="593" text-anchor="end" class="diag-small" font-weight="bold">Merge S<tspan baseline-shift="sub" font-size="6">M</tspan></text>
+
+    <circle cx="568" cy="590" r="5" fill="#f7efe0" stroke="#231d18" stroke-width="1.3"/>
+    <circle cx="568" cy="590" r="1.8" fill="#231d18"/>
+    <text x="580" y="593" text-anchor="start" class="diag-small" font-weight="bold">Split S<tspan baseline-shift="sub" font-size="6">S</tspan></text>
+
+    <!-- Train A on Upper West Siding -->
+    <rect x="115" y="536" width="24" height="11" fill="#efe4ce" stroke="#231d18" stroke-width="0.95"/>
+    <text x="127" y="544.5" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">S</tspan></text>
+    <line x1="139" y1="542" x2="145" y2="542" stroke="#231d18" stroke-width="1"/>
+    <rect x="145" y="536" width="24" height="11" fill="#efe4ce" stroke="#231d18" stroke-width="0.95"/>
+    <text x="157" y="544.5" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">M</tspan></text>
+    <line x1="169" y1="542" x2="175" y2="542" stroke="#231d18" stroke-width="1"/>
+    <rect x="175" y="534" width="26" height="13" fill="#231d18"/>
+    <polygon points="201,536 209,540.5 201,546" fill="#231d18"/>
+    <text x="160" y="527" text-anchor="middle" class="diag-small" font-weight="bold">Train A (𝒯<tspan baseline-shift="sub" font-size="6">A</tspan>)</text>
+
+    <!-- Train B on Lower West Siding -->
+    <rect x="115" y="620" width="24" height="11" fill="#efe4ce" stroke="#231d18" stroke-width="0.95"/>
+    <text x="127" y="628.5" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">F</tspan></text>
+    <line x1="139" y1="626" x2="145" y2="626" stroke="#231d18" stroke-width="1"/>
+    <rect x="145" y="620" width="24" height="11" fill="#efe4ce" stroke="#231d18" stroke-width="0.95"/>
+    <text x="157" y="628.5" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">V</tspan></text>
+    <line x1="169" y1="626" x2="175" y2="626" stroke="#231d18" stroke-width="1"/>
+    <rect x="175" y="618" width="26" height="13" fill="#231d18"/>
+    <polygon points="201,620 209,624.5 201,630" fill="#231d18"/>
+    <text x="160" y="652" text-anchor="middle" class="diag-small" font-weight="bold">Train B (𝒯<tspan baseline-shift="sub" font-size="6">B</tspan>)</text>
+
+    <!-- Expanding Sensory Horizon Rings around Fused Consist on Central Track -->
+    <ellipse cx="425" cy="586" rx="112" ry="52" fill="none" stroke="#231d18" stroke-width="0.6" stroke-dasharray="3,3" opacity="0.55"/>
+    <ellipse cx="425" cy="586" rx="92" ry="38" fill="none" stroke="#231d18" stroke-width="0.7" stroke-dasharray="2,2" opacity="0.7"/>
+
+    <!-- Fused Consist (𝒯_A ⊕ 𝒯_B) on Central Track -->
+    <rect x="330" y="577" width="25" height="12" fill="#efe4ce" stroke="#231d18" stroke-width="1"/>
+    <text x="342.5" y="586" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">F</tspan></text>
+    <line x1="355" y1="583" x2="361" y2="583" stroke="#231d18" stroke-width="1.2"/>
+    <rect x="361" y="577" width="25" height="12" fill="#efe4ce" stroke="#231d18" stroke-width="1"/>
+    <text x="373.5" y="586" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">V</tspan></text>
+    <line x1="386" y1="583" x2="392" y2="583" stroke="#231d18" stroke-width="1.2"/>
+    <rect x="392" y="577" width="25" height="12" fill="#efe4ce" stroke="#231d18" stroke-width="1.2"/>
+    <text x="404.5" y="586" text-anchor="middle" class="diag-small" font-weight="bold">c<tspan baseline-shift="sub" font-size="5.5">R</tspan></text>
+    <line x1="417" y1="583" x2="423" y2="583" stroke="#231d18" stroke-width="1.2"/>
+    <rect x="423" y="577" width="25" height="12" fill="#efe4ce" stroke="#231d18" stroke-width="1"/>
+    <text x="435.5" y="586" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">S</tspan></text>
+    <line x1="448" y1="583" x2="454" y2="583" stroke="#231d18" stroke-width="1.2"/>
+    <rect x="454" y="577" width="25" height="12" fill="#efe4ce" stroke="#231d18" stroke-width="1"/>
+    <text x="466.5" y="586" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">M</tspan></text>
+    <line x1="479" y1="583" x2="485" y2="583" stroke="#231d18" stroke-width="1.2"/>
+    <rect x="485" y="575" width="28" height="14" fill="#231d18"/>
+    <polygon points="513,577 522,582 513,588" fill="#231d18"/>
+
+    <text x="425" y="562" text-anchor="middle" class="diag-label" font-weight="bold">Fused Consist: 𝒯<tspan baseline-shift="sub" font-size="6.5">A</tspan> ⊕ 𝒯<tspan baseline-shift="sub" font-size="6.5">B</tspan></text>
+    <text x="425" y="652" text-anchor="middle" class="diag-small" font-style="italic">Expanded Gauge Horizon (Unified Pneumatic Pipes)</text>
+
+    <!-- Shunted Daughter Scout (⊖) on Upper East Branch -->
+    <rect x="646" y="532" width="24" height="11" fill="#efe4ce" stroke="#231d18" stroke-width="0.95"/>
+    <text x="658" y="540.5" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">V</tspan></text>
+    <line x1="670" y1="538" x2="676" y2="538" stroke="#231d18" stroke-width="1"/>
+    <rect x="676" y="530" width="24" height="13" fill="#231d18"/>
+    <polygon points="700,532 708,536.5 700,542" fill="#231d18"/>
+    <text x="680" y="523" text-anchor="middle" class="diag-small" font-weight="bold">Scout (⊖ E<tspan baseline-shift="sub" font-size="5.5">new</tspan>)</text>
+
+    <!-- Main Express on Lower East Track -->
+    <rect x="636" y="614" width="24" height="11" fill="#efe4ce" stroke="#231d18" stroke-width="0.95"/>
+    <text x="648" y="622.5" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">F</tspan></text>
+    <line x1="660" y1="620" x2="665" y2="620" stroke="#231d18" stroke-width="1"/>
+    <rect x="665" y="614" width="24" height="11" fill="#efe4ce" stroke="#231d18" stroke-width="0.95"/>
+    <text x="677" y="622.5" text-anchor="middle" class="diag-small">c<tspan baseline-shift="sub" font-size="5.5">M</tspan></text>
+    <line x1="689" y1="620" x2="694" y2="620" stroke="#231d18" stroke-width="1"/>
+    <rect x="694" y="612" width="26" height="13" fill="#231d18"/>
+    <polygon points="720,614 728,618.5 720,624" fill="#231d18"/>
+    <text x="682" y="647" text-anchor="middle" class="diag-small" font-weight="bold">Main Express</text>
+
+    <!-- Flow Direction Legend -->
+    <line x1="120" y1="686" x2="236" y2="686" stroke="#231d18" stroke-width="0.8" marker-end="url(#arr2)"/>
+    <text x="178" y="698" text-anchor="middle" class="diag-small">1. Parallel Approach</text>
+    <line x1="355" y1="686" x2="495" y2="686" stroke="#231d18" stroke-width="0.8" marker-end="url(#arr2)"/>
+    <text x="425" y="698" text-anchor="middle" class="diag-small">2. Relay Coupling (⊕)</text>
+    <line x1="615" y1="686" x2="730" y2="686" stroke="#231d18" stroke-width="0.8" marker-end="url(#arr2)"/>
+    <text x="672" y="698" text-anchor="middle" class="diag-small">3. Scout Shunting (⊖)</text>
+  </g>
+
+  <!-- Caption for Fig. 3 -->
+  <text x="85" y="728" class="ink caption">
+    <tspan font-weight="bold" font-style="normal">Fig. 3.</tspan> — Mechanical union at a Classification Yard. Specialist trains enter on parallel sidings, lock couplers through
+  </text>
+  <text x="85" y="743" class="ink caption">
+    the Monad Relay (<tspan font-style="normal">c<tspan baseline-shift="sub" font-size="7">R</tspan></tspan>) on the Central Track to widen their sensory horizon, then split off a Vanguard scout at <tspan font-style="normal">S<tspan baseline-shift="sub" font-size="7">S</tspan></tspan>.
+  </text>
+
+  <!-- § 3. PROPER STEAM-TIME -->
+  <line x1="85" y1="766" x2="765" y2="766" stroke="#231d18" stroke-width="0.5" opacity="0.45"/>
+  <text x="425" y="788" text-anchor="middle" class="ink sub-head">§ 3.&#160; PROPER STEAM-TIME.</text>
+
+  <text x="103" y="814" class="ink body">
+    Space and time in this framework are not a passive external stage; they emerge directly from traffic
+  </text>
+  <text x="85" y="834" class="ink body">
+    among conscious consists. Whenever sustained inferential flux lifts track weight past the double-track
+  </text>
+  <text x="85" y="854" class="ink body">
+    threshold <tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">dt</tspan>, gangs bolt a parallel rail giving a 38 per cent velocity gain. Coupled with boiler
+  </text>
+  <text x="85" y="874" class="ink body">
+    efficiency η(Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>), each engine keeps its own proper chronometer τ, contracting effective separation
+  </text>
+  <text x="85" y="894" class="ink body">
+    along heavily reasoned arteries relative to external clock-time <tspan font-style="italic">t</tspan>:
+  </text>
+
+  <!-- Eq (6) -->
+  <text x="412" y="928" text-anchor="middle" class="ink eq">
+    γ(<tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">vu</tspan>) = 1.38 &#160;if &#160;<tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">vu</tspan> ≥ <tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">dt</tspan> &#160;else &#160;1.00, &#160;&#160;&#160;&#160; <tspan font-style="italic">d</tspan>τ = η(Φ<tspan baseline-shift="sub" font-size="8.5">t</tspan>) · γ(<tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="8.5">vu</tspan>) <tspan font-style="italic">dt</tspan>.
+  </text>
+  <text x="765" y="928" text-anchor="end" class="ink eq">(6)</text>
+
+  <text x="103" y="962" class="ink body">
+    What physics measures as metric curvature and proper time thus arises as the statistical shadow of
+  </text>
+  <text x="85" y="982" class="ink body">
+    Markovian flux across a self-organizing rail-graph—drawing correlated states closer in lived transit.
+  </text>
+
+  <text x="765" y="1008" text-anchor="end" class="catch">§ 4. Geographic Relief… [p. 414]</text>
+
+  <!-- Footer & Printer's Signature -->
+  <text x="85" y="1042" class="ink footer">MCMVI.</text>
+  <text x="425" y="1042" text-anchor="middle" class="ink footer">— 413 —</text>
+  <text x="765" y="1042" text-anchor="end" class="ink footer">3 F 2</text>
+</svg>

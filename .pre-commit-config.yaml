@@ -1,0 +1,28 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-json
+      - id: check-xml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: ["--maxkb=4096"]
+
+  - repo: local
+    hooks:
+      - id: markov-train-test-suite
+        name: Run Markov Train JS and asset test suite
+        entry: node --test js/test.js
+        language: system
+        files: ^(index\.html|styles\.css|js/.*\.js|assets/.*)$
+        pass_filenames: false
+
+      - id: python-gif-script-compile
+        name: Check assets/gifs/generate_gifs.py syntax
+        entry: python3 -m py_compile assets/gifs/generate_gifs.py
+        language: system
+        files: ^assets/gifs/generate_gifs\.py$
+        pass_filenames: false

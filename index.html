@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IX. On the Markov Train — Philosophical Transactions (1906)</title>
+  <meta name="description" content="A 1906 Royal Society manuscript, animated patent plates, and live interactive mechanical simulation of the Markov Train framework of modular cognition and self-refining rail-graphs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="folio-page">
+    <!-- Running Folio Header -->
+    <div class="running-header">
+      <span>VOL. CCVI. — SER. A.</span>
+      <span>PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY.</span>
+      <span>[1906 · PATENT EDITION]</span>
+    </div>
+
+    <!-- Masthead -->
+    <header class="masthead">
+      <h1>
+        <span class="roman-num">IX.</span>
+        <em>On the</em> <span class="main-title-caps">MARKOV TRAIN</span>:
+        <em>A Modular Locomotive Theory of Cartographic Rail-Graphs, Conscious Composition, and Self-Refining Automaton Intelligence.</em>
+      </h1>
+      <p class="byline">By <strong>GAKE JARRISON</strong>, Esq., <em>F.R.S.</em></p>
+      <p class="comm-note">(Received September 14, 1906; Read November 15, 1906 — Accompanied by Interactive Automaton and Kinetoscopic Plates.)</p>
+      <div class="ornament-rule" aria-hidden="true"><span class="ornament-diamond"></span></div>
+    </header>
+
+    <!-- Engraved Navigation -->
+    <nav class="folio-nav" aria-label="Treatise Sections">
+      <a href="#apparatus">§ I. Interactive Apparatus</a>
+      <a href="#mechanics">§ II. Physical Mechanisms</a>
+      <a href="#plates">§ III. Animated Plates</a>
+      <a href="#manuscript">§ IV. 1906 Manuscript</a>
+      <a href="#philosophy">§ V. Philosophical Foundations</a>
+    </nav>
+
+    <!-- At-a-Glance Three-Principle Executive Primer -->
+    <div class="primer-strip" aria-label="Core Principles">
+      <div class="primer-item">
+        <h3>1. The Train Is a Modular Mind</h3>
+        <p>Instead of a memoryless state-point, each locomotive hauls interchangeable brass carriages whose combined state steers every junction decision.</p>
+      </div>
+      <div class="primer-item">
+        <h3>2. The Railway Is a Plastic World</h3>
+        <p>The rail network rewires itself through traffic—reinforcing busy corridors, extending tracks around natural barriers, and reclaiming idle spurs.</p>
+      </div>
+      <div class="primer-item">
+        <h3>3. The Forge Rebuilds Both</h3>
+        <p>Each consist turns its own route history into onboard mechanical upgrades, improving engine efficiency and adding new carriages in transit.</p>
+      </div>
+    </div>
+
+    <!-- ================================================================== -->
+    <!-- § I. INTERACTIVE MECHANICAL SIMULATION                             -->
+    <!-- ================================================================== -->
+    <section id="apparatus" class="treatise-section">
+      <h2 class="section-heading">§ I. Interactive Cartographic Automaton</h2>
+      <p class="section-sub">
+        A live simulation of Equations (1)–(8). Select a scenario, tune the governors, or interact
+        directly with the map to test how modular consists map and reshape their territory.
+      </p>
+
+      <!-- Scenario Presets -->
+      <div class="preset-strip">
+        <div id="preset-bar" class="preset-buttons" role="group" aria-label="Simulation Presets"></div>
+        <span id="preset-description" class="preset-desc"></span>
+      </div>
+
+      <div class="sim-grid">
+        <!-- Main Survey Plate Stage -->
+        <div class="stage-column">
+          <div class="canvas-frame">
+            <div id="canvas-hint" class="canvas-hint" aria-live="polite">
+              <strong>Live Map Controls:</strong> Hover any train, roundhouse, seam, or relief barrier for status · Click a train to inspect its cars · Click open ground to drop a coal seam · <kbd>Shift</kbd>+Click to place a Signal-Box.
+            </div>
+            <canvas id="sim-canvas" width="960" height="600" aria-label="Interactive Markov Train Cartographic Survey Canvas"></canvas>
+          </div>
+
+          <!-- Engraved Survey Map Key Strip -->
+          <div class="map-legend" aria-label="Map Legend">
+            <div class="legend-group">
+              <span class="legend-entry"><span class="leg-line leg-double"></span>Double-Track (+38% speed)</span>
+              <span class="legend-entry"><span class="leg-line leg-single"></span>Single Rail</span>
+              <span class="legend-entry"><span class="leg-line leg-frontier"></span>New Survey (E<sub>new</sub>)</span>
+              <span class="legend-entry"><span class="leg-line leg-rust"></span>Rusting Spur</span>
+              <span class="legend-entry"><span class="leg-dot leg-hub"></span>Roundhouse</span>
+              <span class="legend-entry"><span class="leg-dot leg-seam"></span>Coal Seam</span>
+            </div>
+            <div class="legend-group">
+              <span class="legend-entry"><span class="leg-swatch car-M">M</span>Mill</span>
+              <span class="legend-entry"><span class="leg-swatch car-S">S</span>Store</span>
+              <span class="legend-entry"><span class="leg-swatch car-V">V</span>Survey</span>
+              <span class="legend-entry"><span class="leg-swatch car-F">F</span>Forge</span>
+              <span class="legend-entry"><span class="leg-swatch car-R">R</span>Relay</span>
+            </div>
+          </div>
+
+          <!-- Transport & Actions -->
+          <div class="action-ribbon">
+            <div class="btn-group">
+              <button id="btn-play" type="button" class="brass-btn active">❚❚ Halt Steam</button>
+              <button id="btn-step" type="button" class="brass-btn" title="Advance exactly one full epoch (.)">⏭ +1 Epoch</button>
+              <button id="btn-reset" type="button" class="brass-btn" title="Reset active preset (R)">↺ Reset Atlas</button>
+            </div>
+            <div class="btn-group">
+              <button id="btn-spawn" type="button" class="brass-btn accent-green" title="Dispatch a new five-car pioneer consist from the busiest hub">＋ Dispatch Pioneer</button>
+              <button id="btn-force-forge" type="button" class="brass-btn accent-red" title="Trigger an immediate Eq. (4) recursive refit on the selected train (F)">⚒ Trigger Auto-Forge ℜ</button>
+              <button id="btn-record-gif" type="button" class="brass-btn" title="Capture live canvas frames and export an animated .GIF directly in your browser">◎ Engrave Kinetograph (.GIF)</button>
+            </div>
+          </div>
+
+          <!-- Click-Tools & Overlay Toggles -->
+          <div class="tool-subbar">
+            <div class="tool-pills">
+              <span><strong>Click Mode:</strong></span>
+              <button type="button" class="tool-pill active" data-tool="inspect">Inspect Train / Drop Seam</button>
+              <button type="button" class="tool-pill" data-tool="basin">Chart Coal Seam</button>
+              <button type="button" class="tool-pill" data-tool="junction">Lay Signal-Box</button>
+            </div>
+            <div class="overlay-checks">
+              <label><input id="toggle-probs" type="checkbox" checked> Switch Probs (Π)</label>
+              <label><input id="toggle-labels" type="checkbox" checked> Station Labels</label>
+              <label><input id="toggle-contours" type="checkbox" checked> Seam Contours</label>
+            </div>
+          </div>
+          <div id="gif-status" class="gif-status" aria-live="polite"></div>
+
+          <!-- Real-Time Edwardian Kymograph Strip-Chart -->
+          <div class="canvas-frame">
+            <canvas id="kymograph-canvas" width="960" height="112" aria-label="Real-time Kymograph Signal Chart"></canvas>
+          </div>
+
+          <!-- Guided Field Notes & Experiments -->
+          <div class="experiments-card">
+            <div class="experiments-head">
+              <h4>Field Notes</h4>
+              <span class="shortcut-hints">
+                Keys: <kbd>Space</kbd> Play/Pause · <kbd>.</kbd> +1 Epoch · <kbd>N</kbd> Next Train · <kbd>F</kbd> Refit ℜ · <kbd>R</kbd> Reset
+              </span>
+            </div>
+            <div class="experiments-grid">
+              <button type="button" class="exp-btn" data-experiment="singularity">
+                <strong>A. Auto-Forge Singularity</strong>
+                <span>Accelerated refits (ℜ) compound efficiency η and cognitive yield 𝒦 on the kymograph.</span>
+              </button>
+              <button type="button" class="exp-btn" data-experiment="rewire">
+                <strong>B. Drifting Seams</strong>
+                <span>Migrating seams and high rust decay (λ) force the network to prune old lines and build anew.</span>
+              </button>
+              <button type="button" class="exp-btn" data-experiment="fusion">
+                <strong>C. Yard Fusion</strong>
+                <span>High coupling affinity (⊕) draws rival trains together to merge cars and dispatch scouts.</span>
+              </button>
+              <button type="button" class="exp-btn" data-experiment="memory">
+                <strong>D. Deep Memory</strong>
+                <span>Couples extra Memory Vaults (c<sub>S</sub>) onto Pioneer I—then try shunting them off to compare.</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sidecar Instrument & Governor Desk -->
+        <aside class="control-desk" aria-label="Status and Governor Controls">
+          <!-- Live Instrument Readouts -->
+          <div class="desk-panel">
+            <h3>Instrument Ledger</h3>
+            <div class="stats-grid">
+              <div class="stat-box">
+                <span class="stat-label">Epoch (t)</span>
+                <span id="stat-epoch" class="stat-value">0</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Consists / Cars</span>
+                <span id="stat-trains" class="stat-value">—</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Rails |Eₜ| / |Vₜ|</span>
+                <span id="stat-edges" class="stat-value">—</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Double-Tracks</span>
+                <span id="stat-double" class="stat-value">0</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Avg Efficiency η̄</span>
+                <span id="stat-eta" class="stat-value">1.00</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Cognitive Yield 𝒦</span>
+                <span id="stat-yield" class="stat-value">0.0</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Auto-Forge (ℜ)</span>
+                <span id="stat-refits" class="stat-value">0</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Fusions / Shunts</span>
+                <span id="stat-fusions" class="stat-value">0⊕ / 0⊖</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Selected Train Consist Inspector -->
+          <div class="desk-panel">
+            <h3>
+              Consist Inspector
+              <button id="btn-cycle-train" type="button" class="mini-link-btn" title="Cycle to next active train (N)">Next Train →</button>
+            </h3>
+            <div id="inspector-name" class="inspector-title">Alpine Sovereign</div>
+            <div id="inspector-meta" class="inspector-meta">Loading status…</div>
+            <div id="inspector-consist" class="consist-strip"></div>
+
+            <!-- Interactive Live Yard Coupler Deck -->
+            <div class="coupler-deck">
+              <div class="coupler-title">
+                <span>Live Yard Coupler</span>
+                <span style="text-transform:none; letter-spacing:0; font-style:italic;">max 9 cars</span>
+              </div>
+              <div class="coupler-buttons">
+                <button type="button" class="couple-btn car-M" data-couple="M" title="Couple Logic Mill: sharpens switch selectivity β">＋M</button>
+                <button type="button" class="couple-btn car-S" data-couple="S" title="Couple Memory Vault: strengthens anti-backtracking corridor memory">＋S</button>
+                <button type="button" class="couple-btn car-V" data-couple="V" title="Couple Vanguard Surveyor: boosts frontier track-laying E_new">＋V</button>
+                <button type="button" class="couple-btn car-F" data-couple="F" title="Couple Auto-Forge: accelerates recursive refits ℜ">＋F</button>
+                <button type="button" class="couple-btn car-R" data-couple="R" title="Couple Monad Relay: enables roundhouse fusion ⊕ and fission ⊖">＋R</button>
+                <button id="btn-uncouple-car" type="button" class="couple-btn shunt-btn" title="Uncouple rear carriage from selected consist">✂ Shunt</button>
+              </div>
+              <div class="micro-hint">Couple or shunt cars live to see Switch-Point % bars update below.</div>
+            </div>
+
+            <div class="meter-wrap">
+              <div id="inspector-log-label" class="meter-label">Steam-Log Reservoir ℋₜ</div>
+              <div class="meter-rail"><div id="inspector-log-bar" class="meter-fill"></div></div>
+            </div>
+
+            <div class="meter-label">Active Switch-Point Law Π<sub>v<sub>t</sub>u</sub> (Eq. 2):</div>
+            <div id="inspector-probs" class="prob-list"></div>
+          </div>
+
+          <!-- Parameter Sliders -->
+          <div class="desk-panel">
+            <h3>Boiler Governors</h3>
+            <div class="slider-list">
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="param-rust">Rust Decay Rate (λ)</label>
+                  <span id="param-rust-val" class="s-val">0.032</span>
+                </div>
+                <input id="param-rust" type="range" min="0.005" max="0.090" step="0.002" value="0.032">
+                <span class="slider-hint">Higher: unused spurs rust and prune faster</span>
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="param-alpha">Traffic Reinforcement (α)</label>
+                  <span id="param-alpha-val" class="s-val">0.42</span>
+                </div>
+                <input id="param-alpha" type="range" min="0.10" max="0.90" step="0.02" value="0.42">
+                <span class="slider-hint">Higher: busy corridors double-track sooner</span>
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="param-survey">Frontier Survey Drive (E<sub>new</sub>)</label>
+                  <span id="param-survey-val" class="s-val">72%</span>
+                </div>
+                <input id="param-survey" type="range" min="0.05" max="1.00" step="0.02" value="0.72">
+                <span class="slider-hint">Higher: scouts spike new iron more often</span>
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="param-forge">Auto-Forge Refit Cadence (ℜ)</label>
+                  <span id="param-forge-val" class="s-val">0.68×</span>
+                </div>
+                <input id="param-forge" type="range" min="0.10" max="1.40" step="0.04" value="0.68">
+                <span class="slider-hint">Higher: boilers upgrade and add cars faster</span>
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="param-coupling">Conscious Coupling Affinity (⊕)</label>
+                  <span id="param-coupling-val" class="s-val">66%</span>
+                </div>
+                <input id="param-coupling" type="range" min="0.00" max="1.00" step="0.02" value="0.66">
+                <span class="slider-hint">Higher: trains fuse and split at roundhouses</span>
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="param-beta">Switch Selectivity (β / ψ<sub>u</sub>)</label>
+                  <span id="param-beta-val" class="s-val">2.05</span>
+                </div>
+                <input id="param-beta" type="range" min="0.40" max="3.80" step="0.05" value="2.05">
+                <span class="slider-hint">Higher: sharper focus on richest seams</span>
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="param-speed">Chronometer Pace</label>
+                  <span id="param-speed-val" class="s-val">1.00×</span>
+                </div>
+                <input id="param-speed" type="range" min="0.25" max="3.50" step="0.25" value="1.00">
+                <span class="slider-hint">Playback speed of the rolling simulation</span>
+              </div>
+
+              <label class="check-row">
+                <input id="param-drift" type="checkbox">
+                <span>Drifting Coal Seams (Archipelago)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Telegraph Dispatch Log -->
+          <div class="desk-panel">
+            <h3>Telegraph Chronicle</h3>
+            <ul id="chronicle-list" class="chronicle-list"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- § II. PHYSICAL MECHANISMS                                          -->
+    <!-- ================================================================== -->
+    <section id="mechanics" class="treatise-section">
+      <h2 class="section-heading">§ II. Physical Mechanisms</h2>
+      <p class="section-sub">
+        No silicon switches or hidden subroutines appear in the Markov Train. Every act of inference,
+        memory, cartography, and self-refinement is executed by classic steam, brass, pneumatic,
+        and iron-working hardware.
+      </p>
+
+      <div class="io-table-wrap">
+        <table class="io-table">
+          <thead>
+            <tr>
+              <th>Subsystem</th>
+              <th>Physical Inputs</th>
+              <th>1906 Mechanical Process</th>
+              <th>Outputs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Switch-Point Inference</strong></td>
+              <td>Outgoing track weights (<em>w<sub>vu</sub></em>), nearby coal-seam barometers (<em>ψ<sub>u</sub></em>), and Memory Vault route-cards.</td>
+              <td>At Signal-Box <em>v<sub>t</sub></em>, the <em>Logic Mill</em> gears weigh seam attraction against recent-visit penalties to throw the mechanical track semaphore.</td>
+              <td>Next junction <em>v<sub>t+1</sub> = u</em> via <strong>Eq. (2)</strong> (Π<sub>vu</sub>), plus traffic flux <em>J<sub>vu</sub></em>.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Cartographic Plasticity</strong></td>
+              <td>Rail traffic flux (<em>J<sub>vu</sub></em>), weather corrosion (<em>λ</em>), relief boundaries (<em>Ω</em>), and iron sleepers aboard the Surveyor deck.</td>
+              <td>High-flux routes bolt a parallel second rail (<em>Double-Track</em>, +38% speed via <strong>Eq. 6</strong>); the bow rail-crane lays fresh iron around impassable lakes and peaks (<strong>Eq. 7</strong>); idle spurs rust and are reclaimed.</td>
+              <td>Updated graph <em>G<sub>t+1</sub></em> per <strong>Eq. (3)</strong>, growing via <em>E<sub>new</sub></em> and pruning where <em>w<sub>e</sub> &lt; ε</em>.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Recursive Auto-Forge (ℜ)</strong></td>
+              <td>Tender coal plus empirical <em>Route-Log Capsules</em> (<em>ℋ<sub>t</sub></em>) blown backward from the Engine Cab via an under-chassis pneumatic brass pipe.</td>
+              <td>The trailing <em>Auto-Forge</em> furnace smelts tighter boiler valves and casts a new carriage. A wheeled trolley carries valves forward along an <em>overhead steel roof gantry</em> to the Engine; the new carriage rolls out the rear bay and couples to the rear.</td>
+              <td>Higher boiler efficiency <em>η(Φ<sub>t+1</sub>) &gt; η(Φ<sub>t</sub>)</em> and expanded consist <em>𝒞<sub>t</sub> ⊕ c*</em> per <strong>Eq. (4)</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>4. Yard Composition</strong></td>
+              <td>Two specialist consists converging on parallel approach sidings of a Classification Yard.</td>
+              <td>A <em>Merge Switch</em> locks Train B behind Train A on the Central Assembly Track, joining pneumatic tubes and gauges into one wider observer. A <em>Split Switch</em> later uncouples a fast scout onto a frontier branch.</td>
+              <td>Fused consist <em>𝒯<sub>A</sub> ⊕ 𝒯<sub>B</sub></em> with deeper sensory horizon, or a shunted daughter scout (⊖) per <strong>Eq. (5)</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="section-heading" style="font-size:0.95rem; margin-bottom:14px;">Anatomy of the Five Modular Carriages (𝒞<sub>t</sub>)</h3>
+      <div class="carriage-grid">
+        <article class="carriage-card card-M">
+          <div class="carriage-head">
+            <h4>Logic Mill</h4>
+            <span class="carriage-badge" style="color:#231d18;">c<sub>M</sub> · M</span>
+          </div>
+          <p>Differential brass gear-train inspired by Babbage's analytical columns, weighing outgoing seam barometers at every switch-box.</p>
+          <div class="carriage-io"><strong>Role:</strong> Sharpens switch selectivity <em>β</em> in Eq. (2) toward higher-yield tracks.</div>
+        </article>
+
+        <article class="carriage-card card-S">
+          <div class="carriage-head">
+            <h4>Memory Vault</h4>
+            <span class="carriage-badge" style="color:#1f4959;">c<sub>S</sub> · S</span>
+          </div>
+          <p>Rotating drums of punched brass route-cards recording recently visited junctions to sustain directional momentum.</p>
+          <div class="carriage-io"><strong>Role:</strong> Penalizes backtracking so local Markov switches trace coherent long corridors.</div>
+        </article>
+
+        <article class="carriage-card card-V">
+          <div class="carriage-head">
+            <h4>Vanguard Surveyor</h4>
+            <span class="carriage-badge" style="color:#2c5940;">c<sub>V</sub> · V</span>
+          </div>
+          <p>Theodolite turret and iron-sleeper magazine feeding the locomotive's bow jib-crane across unmapped provinces.</p>
+          <div class="carriage-io"><strong>Role:</strong> Spikes frontier tracks <em>E<sub>new</sub></em> in Eqs. (3) and (7), harvesting discovery gain <em>ΔI</em>.</div>
+        </article>
+
+        <article class="carriage-card card-F">
+          <div class="carriage-head">
+            <h4>Auto-Forge Foundry</h4>
+            <span class="carriage-badge" style="color:#8f2d1e;">c<sub>F</sub> · F</span>
+          </div>
+          <p>Coal-fired cupola furnace and lathe workshop turning pneumatic route-logs into forged boiler upgrades and new cars.</p>
+          <div class="carriage-io"><strong>Role:</strong> Fires recursive refit <em>ℜ</em> in Eq. (4), raising <em>η(Φ)</em> and coupling <em>+c*</em>.</div>
+        </article>
+
+        <article class="carriage-card card-R">
+          <div class="carriage-head">
+            <h4>Monad Relay</h4>
+            <span class="carriage-badge" style="color:#8a5d1c;">c<sub>R</sub> · R</span>
+          </div>
+          <p>Pneumatic hose-bridge and interlocking coupler allowing two trains to unite their log pipes, route-cards, and gauges.</p>
+          <div class="carriage-io"><strong>Role:</strong> Enables roundhouse fusion (⊕) and scout shunting (⊖) per Eq. (5).</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- § III. ANIMATED PATENT PLATES                                      -->
+    <!-- ================================================================== -->
+    <section id="plates" class="treatise-section">
+      <h2 class="section-heading">§ III. Animated Patent Plates</h2>
+      <p class="section-sub">
+        Four looping engraved schematics breaking down each mechanism step by step. Click any plate
+        to inspect it full-size.
+      </p>
+
+      <div class="plates-grid">
+        <figure class="plate-card" style="margin:0;">
+          <div class="plate-media">
+            <img src="assets/gifs/plate_1_auto_forge.gif" data-lightbox-src="assets/gifs/plate_1_auto_forge.gif" data-lightbox-caption="Plate I — Self-Refining Markov Consist (Pneumatic Pipe → Auto-Forge → Overhead Roof Gantry → Rear Coupling)" alt="Plate I: Animated physical mechanism of a self-refining Markov Train showing pneumatic log tube, Auto-Forge, overhead roof gantry hoist, rear car coupling, and bow track-laying crane" loading="lazy">
+          </div>
+          <figcaption class="plate-caption">
+            <strong>Plate I — Self-Refining Consist.</strong> Watch the four-stage physical loop on a three-car manuscript consist (<em>c<sub>M</sub></em> Mill, <em>c<sub>S</sub></em> Store, <em>c<sub>F</sub></em> Forge): blue log capsules blow backward beneath the chassis, a red roof-gantry hoist carries cast valves forward as the efficiency dial climbs, <em>+c*</em> couples to the rear, and the bow crane lowers fresh iron ahead.
+          </figcaption>
+          <div class="plate-footer">
+            <span>Eqs. (1), (4) · Click plate to enlarge ⤢</span>
+            <a href="assets/gifs/plate_1_auto_forge.gif" download>Download (.GIF)</a>
+          </div>
+        </figure>
+
+        <figure class="plate-card" style="margin:0;">
+          <div class="plate-media">
+            <img src="assets/gifs/plate_2_cartographic.gif" data-lightbox-src="assets/gifs/plate_2_cartographic.gif" data-lightbox-caption="Plate II — Plastic Rail-Graph Topology: Switch-Point Probabilities, Double-Track Mainlines, Frontier Survey, and Rust Pruning" alt="Plate II: Animated cartographic rail-graph showing switch-point probabilities, mainline double-tracking, vanguard frontier track laying, and rust pruning" loading="lazy">
+          </div>
+          <figcaption class="plate-caption">
+            <strong>Plate II — Track Plasticity.</strong> Watch junction <em>v<sub>1</sub></em> rebalance transition odds <em>Π<sub>vu</sub></em> across three branches: repeated express traffic doubles the northern coal line, a green Vanguard scout lays <em>E<sub>new</sub></em> past the frontier to <em>v<sub>6</sub></em>, and the unused southern spur decays below <em>ε</em>.
+          </figcaption>
+          <div class="plate-footer">
+            <span>Eqs. (2), (3) · Click plate to enlarge ⤢</span>
+            <a href="assets/gifs/plate_2_cartographic.gif" download>Download (.GIF)</a>
+          </div>
+        </figure>
+
+        <figure class="plate-card" style="margin:0;">
+          <div class="plate-media">
+            <img src="assets/gifs/plate_3_monad_coupling.gif" data-lightbox-src="assets/gifs/plate_3_monad_coupling.gif" data-lightbox-caption="Plate III — Classification Yard Composition: Conscious Fusion (⊕) on Central Assembly Track and Vanguard Scout Fission (⊖)" alt="Plate III: Animated railway Classification Yard showing two specialist trains entering parallel approach sidings, coupling on the assembly track to expand sensory horizon, and shunting a scout onto a northeast branch" loading="lazy">
+          </div>
+          <figcaption class="plate-caption">
+            <strong>Plate III — Classification Yard.</strong> Follow every wheel on real yard tracks: Train A and Train B enter via separate approach sidings, lock together on the Central Assembly Track (expanding the dashed sensory-horizon rings), then split cleanly at the eastern switch into an Express and a Frontier Scout.
+          </figcaption>
+          <div class="plate-footer">
+            <span>Eq. (5) · Click plate to enlarge ⤢</span>
+            <a href="assets/gifs/plate_3_monad_coupling.gif" download>Download (.GIF)</a>
+          </div>
+        </figure>
+
+        <figure class="plate-card" style="margin:0;">
+          <div class="plate-media">
+            <img src="assets/gifs/plate_4_emergence.gif" data-lightbox-src="assets/gifs/plate_4_emergence.gif" data-lightbox-caption="Plate IV — Live Alpine Inland Sea Simulation Trajectory (72-Frame Authentic Engine Capture, Epochs 1–50)" alt="Plate IV: Authentic recorded run of the Alpine Inland Sea simulation showing articulated consists routing around Lake Carnot and Mt. Laplace while expanding a continental rail-graph" loading="lazy">
+          </div>
+          <figcaption class="plate-caption">
+            <strong>Plate IV — Alpine Inland Sea Run.</strong> An unedited 72-frame capture from the default <em>Alpine Inland Sea</em> scenario in § I: articulated consists ring Lake Carnot, double-track the Central Pass, thread the narrow saddle between Mt. Laplace and the Southern Alps, and raise cumulative cognitive yield <em>𝒦</em> past 590.
+          </figcaption>
+          <div class="plate-footer">
+            <span>Eqs. (6)–(8) · Click plate to enlarge ⤢</span>
+            <a href="assets/gifs/plate_4_emergence.gif" download>Download (.GIF)</a>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- § IV. 1906 FACSIMILE MANUSCRIPT (THREE-PAGE FOLIO)                 -->
+    <!-- ================================================================== -->
+    <section id="manuscript" class="treatise-section">
+      <h2 class="section-heading">§ IV. 1906 Manuscript Facsimile</h2>
+      <p class="section-sub">
+        Complete three-page Royal Society memoir (pp. 412–414) by Gake Jarrison, Esq., F.R.S. Click
+        any folio sheet below to inspect the engraving at full archival resolution.
+      </p>
+
+      <div class="manuscript-folio-grid">
+        <figure class="manuscript-panel" style="margin:0;">
+          <div class="manuscript-panel-head">
+            <strong>Page I · p. 412</strong>
+            <span>Abstract · Eqs. (1)–(4)</span>
+          </div>
+          <img id="btn-zoom-manuscript" src="assets/markov_train_manuscript.svg" data-lightbox-src="assets/markov_train_manuscript.svg" data-lightbox-caption="Philosophical Transactions (1906), Vol. CCVI, p. 412 — Page I: Abstract, Fundamental Equations (1)–(4), and Figures 1–2" alt="1906 Philosophical Transactions Page 412: Abstract, Equations 1 to 4, and Figures 1 and 2">
+          <div class="manuscript-panel-foot">
+            <span>Click to zoom ⤢</span>
+            <a href="assets/markov_train_manuscript.svg" download="markov_train_1906_p1.svg">Download SVG</a>
+          </div>
+        </figure>
+
+        <figure class="manuscript-panel" style="margin:0;">
+          <div class="manuscript-panel-head">
+            <strong>Page II · p. 413</strong>
+            <span>Stock, Yard, Time · Eqs. (5)–(6)</span>
+          </div>
+          <img src="assets/markov_train_manuscript_p2.svg" data-lightbox-src="assets/markov_train_manuscript_p2.svg" data-lightbox-caption="Philosophical Transactions (1906), Vol. CCVI, p. 413 — Page II: Table I Carriage Classes, Classification Yard Eq. (5), Fig. 3, and Proper Steam-Time Eq. (6)" alt="1906 Philosophical Transactions Page 413: Table I Carriage Classes, Equation 5, Figure 3 Classification Yard, and Equation 6 Proper Steam-Time">
+          <div class="manuscript-panel-foot">
+            <span>Click to zoom ⤢</span>
+            <a href="assets/markov_train_manuscript_p2.svg" download="markov_train_1906_p2.svg">Download SVG</a>
+          </div>
+        </figure>
+
+        <figure class="manuscript-panel" style="margin:0;">
+          <div class="manuscript-panel-head">
+            <strong>Page III · p. 414</strong>
+            <span>Relief, Yield · Eqs. (7)–(8)</span>
+          </div>
+          <img src="assets/markov_train_manuscript_p3.svg" data-lightbox-src="assets/markov_train_manuscript_p3.svg" data-lightbox-caption="Philosophical Transactions (1906), Vol. CCVI, p. 414 — Page III: Geographic Relief Eq. (7), Fig. 4 Alpine Inland Sea Survey, and Cognitive Yield Eq. (8)" alt="1906 Philosophical Transactions Page 414: Geographic Relief Equation 7, Figure 4 Alpine Inland Sea Survey, and Cognitive Yield Equation 8">
+          <div class="manuscript-panel-foot">
+            <span>Click to zoom ⤢</span>
+            <a href="assets/markov_train_manuscript_p3.svg" download="markov_train_1906_p3.svg">Download SVG</a>
+          </div>
+        </figure>
+      </div>
+
+      <div class="manuscript-concordance">
+        <h3>Equation Concordance (Pages 412–414)</h3>
+        <ul class="eq-digest">
+          <li><strong>Eq. (1) — State Consist (p. 412):</strong> <em>𝒯<sub>t</sub> = (v<sub>t</sub>, 𝒞<sub>t</sub>, Φ<sub>t</sub>)</em> pairs current junction <em>v<sub>t</sub></em>, coupled foundry carriages <em>𝒞<sub>t</sub></em> from <em>{c<sub>M</sub>, c<sub>S</sub>, c<sub>V</sub>, c<sub>F</sub>, c<sub>R</sub>}</em>, and boiler calibration <em>Φ<sub>t</sub></em>.</li>
+          <li><strong>Eq. (2) — Transition Kernel (p. 412):</strong> <em>Π<sub>v<sub>t</sub>u</sub></em> normalizes <em>w<sub>v<sub>t</sub>u</sub> · exp ψ<sub>u</sub>(𝒞<sub>t</sub>, Φ<sub>t</sub>)</em> over outgoing tracks <em>N(v<sub>t</sub>)</em> at each signal-box.</li>
+          <li><strong>Eq. (3) — Plasticity Law (p. 412):</strong> Track weights evolve as <em>(1 − λ)w + αJ</em>; vanguard rails <em>E<sub>new</sub></em> join <em>E<sub>t+1</sub></em> while rusted spurs with <em>w<sub>e</sub> &lt; ε</em> are removed.</li>
+          <li><strong>Eq. (4) — Auto-Forge Operator (p. 412):</strong> <em>ℜ(𝒞<sub>t</sub>, Φ<sub>t</sub>, ℋ<sub>t</sub>)</em> turns pneumatic route-logs into upgraded valves and new carriages under <em>η(Φ<sub>t+1</sub>) &gt; η(Φ<sub>t</sub>)</em>.</li>
+          <li><strong>Eq. (5) — Yard Composition (p. 413):</strong> Relay-equipped consists couple at hubs (<em>𝒯<sub>A</sub> ⊕ 𝒯<sub>B</sub></em>) to widen their sensory horizon and shunt adapted scouts (<em>⊖</em>).</li>
+          <li><strong>Eq. (6) — Proper Steam-Time (p. 413):</strong> Double-tracked trunks (<em>w ≥ w<sub>dt</sub></em>) grant a <em>1.38×</em> geodesic speedup, advancing proper chronometer <em>dτ = η(Φ<sub>t</sub>) γ(w<sub>vu</sub>) dt</em>.</li>
+          <li><strong>Eq. (7) — Conservation Relief (p. 414):</strong> Physical boundary laws appear to bounded observers as impassable seas and massifs (<em>Ω</em>), restricting rails to <em>G<sub>t+1</sub> ∩ Ω = ∅</em>.</li>
+          <li><strong>Eq. (8) — Cognitive Yield (p. 414):</strong> Cumulative inferential work <em>𝒦(𝒯<sub>t</sub>) = ∑ η(Φ<sub>τ</sub>) dim(𝒞<sub>τ</sub>) ΔI<sub>τ</sub></em> unites energy flux, emergent geometry, and conscious evolution under <em>d𝒦/dt &gt; 0</em>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- § V. PHILOSOPHICAL FOUNDATIONS                                     -->
+    <!-- ================================================================== -->
+    <section id="philosophy" class="treatise-section">
+      <h2 class="section-heading">§ V. Philosophical Foundations</h2>
+      <p class="section-sub">
+        How monadology, Markovian dynamics, perceptual gauge-interfaces, conservation barriers, and
+        emergent track geometry unite into one mechanical theory of Nature and mind.
+      </p>
+
+      <div class="philosophy-grid">
+        <article class="essay-card">
+          <h3>I. Rolling Monads</h3>
+          <span class="essay-tag">In the Lineage of Leibniz and Markov</span>
+          <p>
+            Leibniz pictured minds as self-contained <em>Monads</em> combining through a universal
+            calculus, while Markov formalized stochastic transitions conditioned strictly upon
+            present state. The Markov Train unites both in iron: each signal-box obeys a local
+            Markov law, yet coupling specialized carriages along one drawbar (<em>c<sub>1</sub> ⊕ … ⊕ c<sub>k</sub></em>)
+            turns local switch rules into deliberate, memory-bearing intelligence.
+          </p>
+        </article>
+
+        <article class="essay-card">
+          <h3>II. The Gauge Veil</h3>
+          <span class="essay-tag">Perceptual Interfaces and Conscious Composition</span>
+          <p>
+            No engine perceives raw unmediated reality; its barometers compress <em>Terra
+            Incognita</em> into survival-relevant seam gradients and rail gauges—an interface tuned
+            for utility rather than literal depiction. Space itself is not a fixed stage: the
+            continental atlas <em>G<sub>t</sub></em> is the emergent geometry woven by interacting
+            conscious consists. When two trains couple (<em>𝒯<sub>A</sub> ⊕ 𝒯<sub>B</sub></em>),
+            bounded observers compose into a higher-order mind.
+          </p>
+        </article>
+
+        <article class="essay-card">
+          <h3>III. Proper Steam-Time</h3>
+          <span class="essay-tag">Emergent Geodesics of Track and Flux</span>
+          <p>
+            In static Newtonian drafting, equal distances demand equal clock-time. On a plastic
+            Markov railway, sustained inferential flux curves effective distance: double-tracked
+            mainlines contract transit duration between heavily linked ideas, drawing distant
+            provinces closer. Meanwhile, each locomotive keeps its own <em>Proper Chronometer</em>
+            (<em>τ</em>), advancing faster relative to laboratory time as boiler efficiency
+            <em>η(Φ<sub>t</sub>)</em> climbs.
+          </p>
+        </article>
+
+        <article class="essay-card">
+          <h3>IV. Unified Natural Law</h3>
+          <span class="essay-tag">Conservation Relief, Evolution, and Mind</span>
+          <p>
+            To a bounded observer, physical conservation limits and forbidden states present
+            themselves as impassable geography (<em>Ω</em>)—inland seas like <em>Lake Carnot</em>
+            and alpine walls like <em>Mt. Laplace</em> around which causal tracks must curve. As
+            coal seams deplete and shift, self-refining consists survive by maximizing Cognitive
+            Yield (<em>𝒦</em>): unifying energy, emergent spacetime, Darwinian adaptation, and
+            consciousness into a single railway forever re-forging both mind and world.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Colophon -->
+    <footer class="colophon">
+      <span>MCMVI · ROYAL SOCIETY FOLIO</span>
+      <span>— 412–414 —</span>
+      <span>MARKOV TRAIN APPARATUS · STATIC EDITION</span>
+    </footer>
+  </main>
+
+  <!-- Universal Archival Plate & Manuscript Inspection Lightbox -->
+  <div id="manuscript-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Full-size archival plate view">
+    <div class="modal-content">
+      <button id="btn-close-modal" type="button" class="modal-close">✕ Close Folio (Esc)</button>
+      <img id="modal-img" src="assets/markov_train_manuscript.svg" alt="Full-size archival plate">
+      <p id="modal-caption" class="modal-caption"></p>
+    </div>
+  </div>
+
+  <!-- Zero-Build Classic Defer Scripts (works on GitHub Pages AND local file://) -->
+  <script src="js/gif_encoder.js" defer></script>
+  <script src="js/engine.js" defer></script>
+  <script src="js/renderer.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
